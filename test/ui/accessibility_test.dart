@@ -40,6 +40,28 @@ Future<void> openMysteriesOnly(WidgetTester tester) async {
   await tapAndSettle(tester, find.text('Start'));
 }
 
+/// Scrolls the screen's list to [finder] (lists build only what is on screen), then taps it.
+Future<void> scrollAndTap(WidgetTester tester, Finder finder) async {
+  await tester.scrollUntilVisible(finder, 200, scrollable: find.byType(Scrollable).last);
+  await tapAndSettle(tester, finder);
+}
+
+Future<void> openJesseTree(WidgetTester tester) async {
+  await tapAndSettle(tester, find.byKey(const Key('open-learn')));
+  await scrollAndTap(tester, find.byKey(const Key('topic-jesse-tree')));
+}
+
+/// During Advent (2 December 2026): the Home card, the tree half grown, today's figure.
+final Map<String, Visit> adventScreens = {
+  'home (Advent)': (_) async {},
+  'jesse tree (Advent)': (t) async {
+    await tapAndSettle(t, find.byKey(const Key('jesse-today')));
+    await scrollAndTap(t, find.byKey(const Key('jesse-whole-tree')));
+  },
+  'jesse tree: today (Advent)': (t) => tapAndSettle(t, find.byKey(const Key('jesse-today'))),
+};
+final advent = DateTime(2026, 12, 2, 9);
+
 /// Screens to audit, reached from Home the way a person would.
 final Map<String, Visit> screens = {
   'home': (_) async {},
@@ -94,6 +116,11 @@ final Map<String, Visit> screens = {
     await t.scrollUntilVisible(joyful, 200, scrollable: find.byType(Scrollable).last);
     await tapAndSettle(t, joyful);
   },
+  'jesse tree': openJesseTree,
+  'jesse tree: a figure': (t) async {
+    await openJesseTree(t);
+    await scrollAndTap(t, find.text('Noah'));
+  },
   'prayer journal': (t) async {
     await openRosary(t);
     await press(t, LogicalKeyboardKey.arrowRight, 80);
@@ -124,6 +151,23 @@ void main() {
       testWidgets('${entry.key} meets accessibility guidelines (${mode.name})', (tester) async {
         final handle = tester.ensureSemantics();
         await pump(tester, appFor(mode), const Size(400, 800));
+        await entry.value(tester);
+
+        await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+        await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+        await expectLater(tester, meetsGuideline(textContrastGuideline));
+        handle.dispose();
+      });
+    }
+  }
+
+  for (final mode in AppThemeMode.values) {
+    for (final entry in adventScreens.entries) {
+      testWidgets('${entry.key} meets accessibility guidelines (${mode.name})', (tester) async {
+        final handle = tester.ensureSemantics();
+        final app = TestApp(now: advent);
+        await app.themeManager.setMode(mode);
+        await pump(tester, app, const Size(400, 800));
         await entry.value(tester);
 
         await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
@@ -169,6 +213,16 @@ void main() {
         expect(tester.takeException(), isNull);
         final scaler = MediaQuery.textScalerOf(tester.element(find.byType(Scaffold).last));
         expect(scaler.scale(10), greaterThanOrEqualTo(20), reason: '200 % text is applied');
+      });
+    }
+  }
+
+  for (final MapEntry(key: layout, value: (size, tv)) in layouts.entries) {
+    for (final entry in adventScreens.entries) {
+      testWidgets('${entry.key} lays out at 200 % text ($layout)', (tester) async {
+        await pump(tester, TestApp(now: advent, isTelevision: tv), size, textScale: 2);
+        await entry.value(tester);
+        expect(tester.takeException(), isNull);
       });
     }
   }

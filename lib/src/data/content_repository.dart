@@ -2,7 +2,9 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import '../domain/jesse_tree.dart';
 import '../domain/mysteries.dart';
+import '../models/jesse_text.dart';
 import '../models/learn_page.dart';
 import '../models/localized_text.dart';
 import '../models/mystery.dart';
@@ -24,6 +26,7 @@ class ContentRepository {
     this._ordinals,
     this._notes,
     this._learn,
+    this._jesse,
   );
 
   final Map<String, Prayer> _prayers;
@@ -32,23 +35,27 @@ class ContentRepository {
   final List<LocalizedText> _ordinals;
   final Map<String, PrayerNote> _notes;
   final Map<LearnTopic, LearnPage> _learn;
+  final JesseTreeText? _jesse;
 
   static Future<ContentRepository> load(AssetBundle bundle) async {
     final prayerFiles = <String, Map<String, dynamic>>{};
     final mysteryFiles = <String, Map<String, dynamic>>{};
     final noteFiles = <String, Map<String, dynamic>>{};
     final learnFiles = <String, Map<String, dynamic>>{};
+    final jesseFiles = <String, Map<String, dynamic>>{};
     for (final lang in contentLanguages) {
       prayerFiles[lang] = await _readJson(bundle, 'assets/data/prayers/$lang.json');
       mysteryFiles[lang] = await _readJson(bundle, 'assets/data/mysteries/$lang.json');
       noteFiles[lang] = await _readJson(bundle, notesPath(lang));
       learnFiles[lang] = await _readJson(bundle, learnPath(lang));
+      jesseFiles[lang] = await _readJson(bundle, jessePath(lang));
     }
     return ContentRepository.fromJson(
       prayers: prayerFiles,
       mysteries: mysteryFiles,
       notes: noteFiles,
       learn: learnFiles,
+      jesse: jesseFiles,
     );
   }
 
@@ -58,12 +65,16 @@ class ContentRepository {
   /// The "Learn about the Rosary" pages in [lang].
   static String learnPath(String lang) => 'assets/data/learn/$lang.json';
 
+  /// The Jesse Tree's texts in [lang].
+  static String jessePath(String lang) => 'assets/data/jesse_tree/$lang.json';
+
   /// Builds a repository from decoded JSON keyed by language code.
   factory ContentRepository.fromJson({
     required Map<String, Map<String, dynamic>> prayers,
     required Map<String, Map<String, dynamic>> mysteries,
     Map<String, Map<String, dynamic>> notes = const {},
     Map<String, Map<String, dynamic>> learn = const {},
+    Map<String, Map<String, dynamic>> jesse = const {},
   }) {
     // Keep the order of the English file (or first file) for display.
     final order = <String>[];
@@ -151,6 +162,35 @@ class ContentRepository {
       ordinals,
       noteMap,
       _learnPages(learn),
+      jesse.isEmpty ? null : _jesseTree(jesse),
+    );
+  }
+
+  static JesseTreeText _jesseTree(Map<String, Map<String, dynamic>> files) {
+    LocalizedText text(String Function(Map<String, dynamic> json) read) =>
+        LocalizedText({for (final MapEntry(:key, :value) in files.entries) key: read(value)});
+    Map<String, dynamic> figure(Map<String, dynamic> json, JesseFigure f) =>
+        (json['figures'] as Map<String, dynamic>)[f.slug] as Map<String, dynamic>;
+    final english = files['en'] ?? files.values.first;
+    return JesseTreeText(
+      title: text((j) => j['title'] as String),
+      summary: text((j) => j['summary'] as String),
+      sections: [
+        for (var i = 0; i < (english['sections'] as List).length; i++)
+          LearnSection(
+            heading: text((j) => ((j['sections'] as List)[i] as Map)['heading'] as String),
+            text: text((j) => ((j['sections'] as List)[i] as Map)['text'] as String),
+          ),
+      ],
+      figures: {
+        for (final f in JesseFigure.values)
+          f: JesseFigureText(
+            name: text((j) => figure(j, f)['name'] as String),
+            reference: text((j) => figure(j, f)['reference'] as String),
+            reflection: text((j) => figure(j, f)['reflection'] as String),
+            prayer: text((j) => figure(j, f)['prayer'] as String),
+          ),
+      },
     );
   }
 
@@ -207,6 +247,9 @@ class ContentRepository {
 
   /// The page teaching [topic], or null if there is none.
   LearnPage? learnPage(LearnTopic topic) => _learn[topic];
+
+  /// The Jesse Tree's texts (I-04).
+  JesseTreeText get jesseTree => _jesse!;
 
   LocalizedText mysterySetTitle(MysterySet set) => _setTitles[set]!;
 

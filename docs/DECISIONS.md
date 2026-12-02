@@ -579,3 +579,39 @@ Template:
   character in a text, or a new language, needs its range added to `build_fonts.py`; the
   test says which one. A new kind of resource (another site, a web worker) must be added to
   the CSP on purpose.
+
+## ADR-044: The Jesse Tree by the days of Advent, with late Advent's Gospels fixed
+- Date: 2026-12-02 · Status: Accepted
+- Context: The owner asked for a Jesse Tree during Advent (issue I-04, #95): one figure a day
+  with a reading, a symbol and a prayer, counted by the days of Advent (22 to 28, depending
+  on the year), as a separate devotion, with a daily reminder and drawn symbols. Jesse Tree
+  booklets mostly use a fixed list for 1-24 December, which doesn't fit a calendar that starts
+  on the First Sunday of Advent.
+- Options considered: a fixed list of 28 that drops figures in short years; one of 22 that
+  doubles up in long years; a split list. For the readings in Spanish (the Torres Amat's Old
+  Testament isn't transcribed online): the Reina-Valera 1909 (public domain, Protestant,
+  "Jehová"), the Biblia en Español Sencillo ("una joven" in Isaiah 7:14), the Santa Biblia
+  libre para el mundo (public domain, with the deuterocanonical books, "la virgen", "Yahvé"),
+  or the reference only. For God's name in the Old Testament: keep the translation's
+  "Yahweh"/"Yahvé", or render it "the Lord".
+- Decision: **17-24 December are fixed** and follow the Gospels of that week's weekday
+  Masses (the genealogy, Joseph, Zechariah, Mary, Elizabeth, the Magnificat, John, Jesus),
+  so the last week always lines up with the liturgy and Christmas Eve is Jesus. The **20 Old
+  Testament figures** fill the First Sunday of Advent to 16 December (14 to 20 days); when
+  there are fewer days, ranked pairs that tell one story share a day (Moses and the Passover
+  first). The rule is pure Dart (`domain/jesse_tree.dart`) and tested for 2020-2060.
+  Spanish Old Testament readings come from the **Biblia libre para el mundo** (owner's
+  choice), credited per reading and on the licence page. **God's name is rendered "the
+  Lord"** (owner's choice), as the Church asked in 2008 and as the Douay-Rheims does: an
+  explicit list of rules in `tool/scripture/build.py` (the article joined to a preposition,
+  *Seigneur Dieu* for Adonai YHWH, no article when God is addressed), and the build stops if
+  the name is left anywhere. The néo-Crampon excerpts are therefore adapted, which its
+  CC BY-SA licence allows with a note; the note is under each reading and on the licence
+  page. Symbols are the app's own line drawings, as SVG path data drawn in the theme's
+  colours (no image files, no new package). Texts are content JSON like the Learn pages
+  (ADR-037); the reminder adds one line in Advent.
+- Consequences: The eBible sources were republished since ADR-041, with new hashes; the
+  mystery passages were checked unchanged before re-pinning. The Biblia libre is a draft that
+  is still being revised: its hash pin stops the build when it changes, and the new text must
+  be reviewed. The figures' texts and the Spanish and French choices belong in the
+  native-speaker review (C-02).

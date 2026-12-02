@@ -16,6 +16,10 @@ TRANSCRIPTION = {
     "( le bendijo)": "(le bendijo)",
     "digo á Jesus": "dijo á Jesus",
     "se turbo,": "se turbó,",
+    "engéndró": "engendró",
+    "engcedró": "engendró",
+    "inerédulos": "incrédulos",
+    "¿ Quién": "¿Quién",
 }
 
 # Words whose stress or meaning needs a context to decide.
@@ -35,6 +39,13 @@ PHRASES = {
     "á fuera": "afuera",
     "en cinta": "encinta",
     "Espíritu santo": "Espíritu Santo",
+    "David engendro á": "David engendró a",
+    "recobro el habla": "recobró el habla",
+    "Jesu-Cristo": "Jesucristo",
+    # Judah, son of Jacob, in the genealogy (not Judas Iscariot).
+    "á Júdas,": "a Judá,",
+    "Júdas engendró": "Judá engendró",
+    "hé aquí": "he aquí",
 }
 
 WORDS = {
@@ -47,6 +58,9 @@ WORDS = {
     "Simeon": "Simeón", "Jordan": "Jordán", "Pentecostes": "Pentecostés", "Parthos": "Partos",
     "Cappadocia": "Capadocia", "Phrygia": "Frigia", "Pamphylia": "Panfilia",
     "Egypto": "Egipto", "Lybia": "Libia", "Jesus": "Jesús", "Maria": "María", "Amen": "Amén",
+    "Zachàrias": "Zacarías", "Zachàrías": "Zacarías", "Thamar": "Tamar", "Pharés": "Fares",
+    "Esron": "Esrom", "Naasson": "Naasón", "Salmon": "Salmón", "Ruth": "Rut", "Jessé": "Jesé",
+    "Salomon": "Salomón", "Emmanuel": "Emanuel",
     # Old spellings.
     "muger": "mujer", "Muger": "Mujer", "mugeres": "mujeres", "ropage": "ropaje",
     "hydrias": "hidrias", "jóven": "joven", "contínuo": "continuo", "Entónces": "Entonces",
@@ -66,6 +80,8 @@ WORDS = {
     "teneis": "tenéis", "habeis": "habéis", "venis": "venís", "lloreis": "lloréis",
     "tengais": "tengáis", "hayais": "hayáis", "seais": "seáis", "viendole": "viéndole",
     "poniendose": "poniéndose", "caido": "caído", "poseidos": "poseídos",
+    "pié": "pie", "fé": "fe", "oidos": "oídos", "queria": "quería", "divulgaronse": "divulgáronse",
+    "pais": "país", "pensais": "pensáis", "Altisimo": "Altísimo",
 }
 
 

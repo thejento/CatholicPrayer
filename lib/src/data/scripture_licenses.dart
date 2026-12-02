@@ -11,8 +11,10 @@ void registerScriptureLicenses() {
 French Bible passages: Sainte Bible néo-Crampon Libre, a modernisation of the Catholic
 Crampon translation. Copyright © 2022 Fraternité de Tibériade. Licensed under the Creative
 Commons Attribution-ShareAlike 4.0 licence (https://creativecommons.org/licenses/by-sa/4.0/).
-Unmodified excerpts, from eBible.org (https://ebible.org/Scriptures/details.php?id=francl),
-except Luke 1:45, which is cut short there and is completed from the Crampon 1923 (public domain).''',
+Excerpts from eBible.org (https://ebible.org/Scriptures/details.php?id=francl). Changes:
+Luke 1:45, which is cut short there, is completed from the Crampon 1923 (public domain); in
+the Old Testament readings of the Jesse Tree, the divine name "Yahweh" is rendered
+"le Seigneur", as the Church asks for prayer. The adapted excerpts are under the same licence.''',
     );
     yield const LicenseEntryWithLineBreaks(
       ['Scripture: Douay-Rheims Bible'],
@@ -26,6 +28,14 @@ Text from eBible.org (https://ebible.org/Scriptures/details.php?id=engDRA).''',
 Spanish Bible passages: La Sagrada Biblia, translated by Félix Torres Amat (1836 edition).
 Public domain. Text from the Spanish Wikisource transcription
 (https://es.wikisource.org/wiki/La_Sagrada_Biblia_(XIII)), with modernized spelling.''',
+    );
+    yield const LicenseEntryWithLineBreaks(
+      ['Scripture: Santa Biblia libre para el mundo'],
+      '''
+Spanish Old Testament readings of the Jesse Tree: Santa Biblia libre para el mundo, translated
+by David Williams and Michael Paul Johnson. Public domain. Text from eBible.org
+(https://ebible.org/Scriptures/details.php?id=spablm). The divine name "Yahvé" is rendered
+"el Señor", as the Church asks for prayer.''',
     );
   });
 }

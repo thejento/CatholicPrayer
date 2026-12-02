@@ -4,12 +4,14 @@ import 'package:provider/provider.dart';
 
 import 'data/content_repository.dart';
 import 'domain/clock.dart';
+import 'domain/jesse_tree.dart';
 import 'domain/mysteries.dart';
 import 'domain/rosary_sequence.dart';
 import 'models/learn_page.dart';
 import 'providers/saved_session_controller.dart';
 import 'ui/screens/about_today_screen.dart';
 import 'ui/screens/home_screen.dart';
+import 'ui/screens/jesse_tree_screen.dart';
 import 'ui/screens/journal_screen.dart';
 import 'ui/screens/learn_screen.dart';
 import 'ui/screens/mystery_picker_screen.dart';
@@ -33,6 +35,10 @@ abstract final class Routes {
   static const journal = '/journal';
   static const divineMercy = '/chaplet/divine-mercy';
   static const learn = '/learn';
+  static const jesseTree = '/jesse-tree';
+
+  /// A figure of the Jesse Tree: `/jesse-tree/noah`.
+  static String jesseFigure(JesseFigure figure) => '/jesse-tree/${figure.slug}';
 
   /// A page of "Learn about the Rosary": `/learn/joyful`.
   static String learnTopic(LearnTopic topic) => '/learn/${topic.slug}';
@@ -93,6 +99,20 @@ GoRouter _router() => GoRouter(
                   LearnTopic.fromSlug(state.pathParameters['topic']) == null ? Routes.learn : null,
               builder: (_, state) =>
                   LearnTopicScreen(topic: LearnTopic.fromSlug(state.pathParameters['topic'])!),
+            ),
+          ],
+        ),
+        GoRoute(
+          path: 'jesse-tree',
+          builder: (_, _) => const JesseTreeScreen(),
+          routes: [
+            GoRoute(
+              path: ':figure',
+              redirect: (_, state) => JesseFigure.fromSlug(state.pathParameters['figure']) == null
+                  ? Routes.jesseTree
+                  : null,
+              builder: (_, state) =>
+                  JesseFigureScreen(figure: JesseFigure.fromSlug(state.pathParameters['figure'])!),
             ),
           ],
         ),

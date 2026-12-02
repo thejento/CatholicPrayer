@@ -16,7 +16,7 @@ const base = process.argv[2];
 const chrome = process.argv[3] ?? 'google-chrome';
 const SCREENS = ['', '#/library', '#/library/hail_mary', '#/learn', '#/learn/joyful',
   '#/pray', '#/settings', '#/today', '#/chaplet/divine-mercy', '#/rosary/sorrowful',
-  '#/rosary/joyful/passage/1'];
+  '#/rosary/joyful/passage/1', '#/jesse-tree', '#/jesse-tree/noah'];
 const LANGUAGES = ['en', 'es', 'fr'];
 const origin = new URL(base).origin;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

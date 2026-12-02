@@ -1,0 +1,189 @@
+{
+  "language": "en",
+  "title": "The Jesse Tree",
+  "summary": "An Advent devotion: one figure a day, from Creation to the birth of Jesus.",
+  "sections": [
+    {
+      "heading": "Where the name comes from",
+      "text": "The prophet Isaiah promised: “There shall come forth a rod out of the root of Jesse” (Isaiah 11:1). Jesse was the father of King David, and Jesus was born of David’s family. From the Middle Ages, artists showed this promise as a tree growing from Jesse, with the ancestors of Jesus in its branches. Famous examples are the stained-glass windows of the cathedral of Chartres and the basilica of Saint-Denis, in France."
+    },
+    {
+      "heading": "An Advent custom",
+      "text": "Many families, schools and parishes keep a Jesse Tree during Advent. Each day they read a passage from the Bible and hang a small symbol on a branch. Day by day, the story of God’s promise grows on the tree, from Creation to the birth of Jesus."
+    },
+    {
+      "heading": "Using it in the app",
+      "text": "From the First Sunday of Advent to 24 December, the home screen shows today’s figure. Read the passage, look at the symbol and say the short prayer: it takes a few minutes. Children can draw the symbol and hang it on a branch at home. From 17 to 24 December the readings are the Gospels of the weekday Masses. When Advent is short, two figures share a day."
+    }
+  ],
+  "figures": {
+    "creation": {
+      "name": "Creation",
+      "reference": "Genesis 1:1-5",
+      "reflection": "Before anything else, God speaks, and there is light. The story of the Jesse Tree begins here: everything that exists comes from God’s word, and God sees that it is good.",
+      "prayer": "God, maker of all things, open my eyes to the light you give each day."
+    },
+    "adam-and-eve": {
+      "name": "Adam and Eve",
+      "reference": "Genesis 3:9-15",
+      "reflection": "The first man and woman turn away from God and hide. Yet God comes looking for them, and promises that the offspring of the woman will one day crush the serpent’s head. Christians have long seen in this the first announcement of a Saviour.",
+      "prayer": "Lord, when I hide from you, come looking for me, and teach me to trust your promise."
+    },
+    "noah": {
+      "name": "Noah",
+      "reference": "Genesis 9:8-13",
+      "reflection": "After the flood, God makes a covenant with Noah and with every living creature, and sets the rainbow in the clouds as its sign. God does not give up on the world.",
+      "prayer": "Faithful God, when I see a rainbow, remind me that you keep your promises."
+    },
+    "abraham": {
+      "name": "Abraham",
+      "reference": "Genesis 15:1-6",
+      "reflection": "God tells Abram, an old man without children, to look up and count the stars: so many will his descendants be. Abram believes, and he becomes the father of the people from whom Jesus will be born.",
+      "prayer": "God of Abraham, give me a faith that trusts you even when I cannot see the way."
+    },
+    "isaac": {
+      "name": "Isaac",
+      "reference": "Genesis 22:9-14",
+      "reflection": "Abraham is ready to give God even his son Isaac, the child of the promise. God stops his hand and provides a ram instead. The Church sees in Isaac, who carried the wood up the mountain, an image of Jesus carrying the cross.",
+      "prayer": "Lord, you provide what we need; help me to give you what I hold most dear."
+    },
+    "jacob": {
+      "name": "Jacob",
+      "reference": "Genesis 28:10-15",
+      "reflection": "Jacob, far from home, sleeps with a stone for a pillow. In a dream he sees a ladder joining earth and heaven, and hears God promise to be with him wherever he goes.",
+      "prayer": "God of Jacob, be with me wherever I go, and bring me home to you."
+    },
+    "joseph-of-egypt": {
+      "name": "Joseph, son of Jacob",
+      "reference": "Genesis 45:3-8",
+      "reflection": "Out of jealousy, Joseph’s brothers sold him as a slave. Years later, as governor of Egypt, he forgives them and saves his family from famine: God has brought good out of the harm they did.",
+      "prayer": "Lord, give me a heart that forgives, and trust that you can bring good out of every hurt."
+    },
+    "moses": {
+      "name": "Moses",
+      "reference": "Exodus 3:1-6",
+      "reflection": "While tending sheep, Moses sees a bush that burns without being consumed. God calls him by name and sends him to free his people from slavery in Egypt. Later God gives the Law to the people through him.",
+      "prayer": "Holy God, you call me by name; help me to listen and to answer: here I am."
+    },
+    "passover": {
+      "name": "The Passover lamb",
+      "reference": "Exodus 12:21-27",
+      "reflection": "On the night they leave Egypt, each family of Israel shares a lamb and marks its door with the lamb’s blood, and death passes over their homes. Jesus, the Lamb of God, gives his life at Passover to set us free.",
+      "prayer": "Lamb of God, you take away the sins of the world: have mercy on us."
+    },
+    "joshua": {
+      "name": "Joshua",
+      "reference": "Joshua 6:15-20",
+      "reflection": "After forty years in the desert, Joshua leads the people into the promised land. At Jericho the priests sound the trumpets, the people shout, and the walls fall: the victory belongs to God.",
+      "prayer": "Lord, lead me into your promises, and let me rely on your strength, not mine."
+    },
+    "ruth": {
+      "name": "Ruth",
+      "reference": "Ruth 4:13-17",
+      "reflection": "Ruth, a foreigner from Moab, stays faithful to her mother-in-law Naomi and makes Naomi’s people her own. She marries Boaz, and their son Obed is the grandfather of King David: a stranger becomes part of the family of Jesus.",
+      "prayer": "Faithful God, make me loyal to those you give me, and open my door to the stranger."
+    },
+    "samuel": {
+      "name": "Samuel",
+      "reference": "1 Samuel 3:1-10",
+      "reflection": "The boy Samuel serves in the house of God. Three times he hears his name in the night and runs to the priest Eli, until Eli understands that God is calling. Samuel answers: speak, your servant is listening.",
+      "prayer": "Speak, Lord, your servant is listening."
+    },
+    "jesse": {
+      "name": "Jesse",
+      "reference": "Isaiah 11:1-5",
+      "reflection": "Jesse of Bethlehem is the father of King David. Isaiah promises that a shoot will grow from the root of Jesse: when David’s royal line seems cut down, God will raise up a new king, full of the Spirit. This is the tree that gives the Jesse Tree its name.",
+      "prayer": "Come, Lord Jesus, shoot from the root of Jesse, and fill us with your Spirit."
+    },
+    "david": {
+      "name": "David",
+      "reference": "1 Samuel 16:6-13",
+      "reflection": "Samuel comes to Jesse’s house to anoint a king. God passes over the older brothers and chooses the youngest, the shepherd boy David, for God looks at the heart. David will sing to God with his harp, and Jesus will be called the Son of David.",
+      "prayer": "Lord, you look at the heart: make my heart pleasing to you."
+    },
+    "solomon": {
+      "name": "Solomon",
+      "reference": "1 Kings 3:5-12",
+      "reflection": "When God invites the young King Solomon to ask for anything, he does not ask for riches or a long life, but for a wise and understanding heart. Solomon builds the Temple in Jerusalem, the house of God among the people.",
+      "prayer": "God of wisdom, give me an understanding heart, to know what is right."
+    },
+    "elijah": {
+      "name": "Elijah",
+      "reference": "1 Kings 19:9-13",
+      "reflection": "The prophet Elijah called down fire on the altar to show the people the true God. Later, worn out, he waits for God on the mountain. God is not in the wind, the earthquake or the fire, but in a gentle breeze.",
+      "prayer": "Lord, quiet my heart, so that I can hear you in the silence."
+    },
+    "jonah": {
+      "name": "Jonah",
+      "reference": "Jonah 3:1-5",
+      "reflection": "Jonah first ran away from God’s call and spent three days inside a great fish. Sent a second time, he preaches in Nineveh, and the whole city turns back to God. Jesus spoke of the sign of Jonah when he foretold his resurrection.",
+      "prayer": "Merciful God, when I run from you, call me again, and turn my heart back to you."
+    },
+    "isaiah": {
+      "name": "Isaiah",
+      "reference": "Isaiah 7:10-14",
+      "reflection": "The prophet Isaiah gives the king a sign from God: a virgin will conceive and bear a son, and he will be called Emmanuel, which means God with us. Saint Matthew sees this fulfilled in the birth of Jesus.",
+      "prayer": "O come, Emmanuel, God with us, and stay with us."
+    },
+    "jeremiah": {
+      "name": "Jeremiah",
+      "reference": "Jeremiah 33:14-16",
+      "reflection": "Jeremiah once watched a potter reshape the clay and understood that God can make his people new. In dark times for Jerusalem, he announces days of hope: a just branch will grow for David. The Church reads this promise at the start of Advent.",
+      "prayer": "Lord, shape me like clay in your hands, and make my heart new."
+    },
+    "daniel": {
+      "name": "Daniel",
+      "reference": "Daniel 7:13-14",
+      "reflection": "Daniel stays faithful to God far from home, even in the lions’ den. In a vision he sees one like a son of man coming on the clouds and receiving a kingdom that will never end. Jesus calls himself the Son of Man.",
+      "prayer": "Lord, keep me faithful to you, and may your kingdom come."
+    },
+    "genealogy": {
+      "name": "The family of Jesus",
+      "reference": "Matthew 1:1-6",
+      "reflection": "On 17 December the Church reads the opening of Saint Matthew’s Gospel: the family tree of Jesus, son of David, son of Abraham. Many figures of the Jesse Tree are named in it, Jesse among them.",
+      "prayer": "Lord Jesus, you became part of a human family: bless my family and all who came before us."
+    },
+    "joseph": {
+      "name": "Joseph",
+      "reference": "Matthew 1:18-24",
+      "reflection": "Joseph, a carpenter of the house of David, is engaged to Mary. In a dream an angel tells him not to be afraid: the child comes from the Holy Spirit. Joseph wakes up, does as the angel said, and takes Mary into his home.",
+      "prayer": "Saint Joseph, teach me to listen to God and to do what God asks."
+    },
+    "zechariah": {
+      "name": "Zechariah",
+      "reference": "Luke 1:11-17",
+      "reflection": "The priest Zechariah is offering incense in the Temple when an angel announces that his wife Elizabeth, though old, will have a son. The child, John, will prepare the people for the Lord.",
+      "prayer": "Lord, help me to believe that nothing is impossible for you."
+    },
+    "mary": {
+      "name": "Mary",
+      "reference": "Luke 1:26-38",
+      "reflection": "The angel Gabriel greets Mary, full of grace, and tells her she will be the mother of the Son of the Most High. Mary answers: be it done to me according to your word.",
+      "prayer": "Holy Mary, help me to say yes to God, as you did."
+    },
+    "elizabeth": {
+      "name": "Elizabeth",
+      "reference": "Luke 1:39-45",
+      "reflection": "Mary hurries through the hill country to visit her relative Elizabeth. At Mary’s greeting, the child John leaps in Elizabeth’s womb, and Elizabeth, filled with the Holy Spirit, cries out: blessed are you among women.",
+      "prayer": "Lord, fill me with joy when I meet you in others."
+    },
+    "magnificat": {
+      "name": "Mary’s song",
+      "reference": "Luke 1:46-55",
+      "reflection": "Mary praises God for the great things he has done: he lifts up the lowly and fills the hungry with good things. The Church sings her song, the Magnificat, at Evening Prayer every day.",
+      "prayer": "My soul proclaims the greatness of the Lord."
+    },
+    "john-the-baptist": {
+      "name": "John the Baptist",
+      "reference": "Luke 1:57-66",
+      "reflection": "Elizabeth gives birth to a son. Zechariah, who could not speak since the angel’s visit, writes: his name is John. At once he speaks again and praises God. John will baptise in the Jordan and prepare the way for Jesus.",
+      "prayer": "Lord, help me to prepare the way for you in my life."
+    },
+    "jesus": {
+      "name": "Jesus",
+      "reference": "Luke 1:76-79",
+      "reflection": "Zechariah sings of the dawn from on high that will visit us, to shine on those who sit in darkness and guide our feet into the way of peace. On Christmas night that light is born in Bethlehem: Jesus, the Light of the world.",
+      "prayer": "Come, Lord Jesus, light of the world, and guide us in the way of peace."
+    }
+  }
+}

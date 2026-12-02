@@ -6,6 +6,7 @@ import '../../data/content_repository.dart';
 import '../../data/device_profile.dart';
 import '../../data/saints_repository.dart';
 import '../../domain/clock.dart';
+import '../../domain/jesse_tree.dart';
 import '../../domain/liturgical_calendar.dart';
 import '../../domain/mysteries.dart';
 import '../../domain/sanctoral.dart';
@@ -16,7 +17,9 @@ import '../../providers/settings_controller.dart';
 import '../../providers/saved_session_controller.dart';
 import '../../routes.dart';
 import '../liturgy_text.dart';
+import 'jesse_tree_screen.dart';
 import '../step_text.dart';
+import '../widgets/jesse_symbol.dart';
 import '../widgets/saint_sheet.dart';
 import '../widgets/web_footer.dart';
 
@@ -42,6 +45,8 @@ class HomeScreen extends StatelessWidget {
     final saved = context.watch<SavedSessionController>().saved;
     // Steps in the saved Rosary with today's ending setting (F-23).
     final total = saved == null ? 0 : buildSequence(saved.mode, ending: settings.ending).length;
+    // During Advent: today's figure of the Jesse Tree (I-04).
+    final jesse = jesseTreeDay(today);
 
     return Scaffold(
       appBar: AppBar(
@@ -117,6 +122,24 @@ class HomeScreen extends StatelessWidget {
                     ],
                   ),
                 ),
+                if (jesse != null) ...[
+                  const SizedBox(height: 12),
+                  Card(
+                    child: ListTile(
+                      key: const Key('jesse-today'),
+                      contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+                      leading: JesseSymbol(figure: jesse.figures.first, size: 48),
+                      title: Text(l10n.jesseTreeToday),
+                      subtitle: Text(
+                        '${l10n.jesseDay(jesse.number)} · '
+                        '${jesseDayNames(l10n, content, jesse, lang)}',
+                        style: theme.textTheme.titleMedium,
+                      ),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => context.push(Routes.jesseFigure(jesse.figures.first)),
+                    ),
+                  ),
+                ],
                 if (saved != null) ...[
                   const SizedBox(height: 12),
                   Card(
