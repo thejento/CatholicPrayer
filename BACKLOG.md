@@ -5,7 +5,7 @@
 
 Each issue title starts with a stable ID: **F** = feature, **T** = TV, **W** = web,
 **Q** = quality, **O** = ops/CI/CD, **C** = content, **I** = idea (not committed).
-A new item takes the next free number of its prefix (next: F-34, T-05, W-03, Q-06, O-18, C-05, I-04).
+A new item takes the next free number of its prefix (next: F-36, T-05, W-03, Q-06, O-18, C-05, I-05).
 Iterations are milestones; labels give the type, `owner` for the owner's own tasks,
 `on hold` when blocked. Close the issue from the PR that does it (`Closes #NN`).
 Design: [docs/DESIGN.md](docs/DESIGN.md) · Decisions: [docs/DECISIONS.md](docs/DECISIONS.md)
@@ -91,3 +91,4 @@ Design: [docs/DESIGN.md](docs/DESIGN.md) · Decisions: [docs/DECISIONS.md](docs/
 - [x] r-15 Async-safety lints (`discarded_futures`, `cancel_subscriptions`, `close_sinks`); a failed settings save is logged, not lost
 - [x] r-06 The web app loads nothing from other sites: CanvasKit and Roboto bundled, CSP, checked in a headless browser (ADR-043)
 - [x] Scanner dependency: OpenTelemetry 1.45.2 (GHSA-mf5v-w3w3-f6cg, published 2026-11-13) via overrides.txt (ADR-042); unblocks the OSV check
+- [x] Scanner dependency: wcmatch 12.0.3 (GHSA-53pm-wgxf-c6qf, published 2026-11-20) via overrides.txt (ADR-042); unblocks the OSV check
