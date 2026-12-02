@@ -213,5 +213,18 @@
   "voiceFailed": "No se pudo reproducir la voz. Puedes continuar con Siguiente.",
   "reminderFailed": "No se pudo programar el recordatorio. Inténtalo de nuevo más tarde.",
   "startupFailedTitle": "La aplicación no pudo iniciarse",
-  "startupFailedMessage": "Ciérrala y vuelve a abrirla. Si sigue ocurriendo, reinstala la aplicación o avísanos en esta dirección:"
+  "startupFailedMessage": "Ciérrala y vuelve a abrirla. Si sigue ocurriendo, reinstala la aplicación o avísanos en esta dirección:",
+  "jesseTreeToday": "Hoy en el árbol de Jesé",
+  "jesseDay": "Día {number}",
+  "jesseDayOf": "Día {number} de {total}",
+  "jesseNotYet": "todavía no",
+  "jesseFigurePair": "{first} y {second}",
+  "jesseReading": "Lectura",
+  "jessePrayer": "Oración",
+  "jessePrevious": "Anterior",
+  "jesseNext": "Siguiente",
+  "jesseWholeTree": "Todo el árbol",
+  "jesseAbout": "Sobre el árbol de Jesé",
+  "learnGroupSeasons": "A lo largo del año litúrgico",
+  "reminderJesse": "En el árbol de Jesé: {figures}."
 }

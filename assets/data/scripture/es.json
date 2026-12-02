@@ -85,7 +85,7 @@
         },
         {
           "v": 44,
-          "t": "Pues lo mismo fue penetrar la voz de tu salutación en mis oidos, que dar saltos de júbilo la criatura en mi vientre."
+          "t": "Pues lo mismo fue penetrar la voz de tu salutación en mis oídos, que dar saltos de júbilo la criatura en mi vientre."
         },
         {
           "v": 45,
@@ -812,6 +812,890 @@
         {
           "v": 1,
           "t": "En esto, apareció un gran prodigio en el cielo: Una mujer vestida del sol, y la luna debajo de sus pies, y en su cabeza una corona de doce estrellas:"
+        }
+      ]
+    },
+    "jesse_creation": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 1,
+          "t": "En el principio, Dios creó los cielos y la tierra."
+        },
+        {
+          "v": 2,
+          "t": "La tierra estaba sin forma y vacía. Las tinieblas cubrían la superficie del abismo y el Espíritu de Dios se cernía sobre la superficie de las aguas."
+        },
+        {
+          "v": 3,
+          "t": "Dios dijo: «Hágase la luz», y la luz se hizo."
+        },
+        {
+          "v": 4,
+          "t": "Dios vio que la luz era buena y separó Dios la luz de las tinieblas."
+        },
+        {
+          "v": 5,
+          "t": "Dios llamó a la luz «día», y a las tinieblas las llamó «noche». Y hubo tarde y hubo mañana: el primer día."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_adam-and-eve": {
+      "chapter": 3,
+      "verses": [
+        {
+          "v": 9,
+          "t": "Mas el Señor Dios llamó al hombre, y le dijo: «¿Dónde estás tú?»"
+        },
+        {
+          "v": 10,
+          "t": "Y él respondió: «Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y me escondí»."
+        },
+        {
+          "v": 11,
+          "t": "Y Dios le dijo: «¿Quién te enseñó que estabas desnudo? ¿Has comido del árbol de que yo te mandé no comieses?»"
+        },
+        {
+          "v": 12,
+          "t": "Y el hombre respondió: «La mujer que me diste por compañera me dio del árbol, y yo comí»."
+        },
+        {
+          "v": 13,
+          "t": "Entonces el Señor Dios dijo a la mujer: «¿Qué es lo que has hecho?» Y dijo la mujer: «La serpiente me engañó, y comí»."
+        },
+        {
+          "v": 14,
+          "t": "Y el Señor Dios dijo a la serpiente: «Por cuanto esto hiciste, maldita serás entre todas las bestias y entre todos los animales del campo; sobre tu pecho andarás, y polvo comerás todos los días de tu vida."
+        },
+        {
+          "v": 15,
+          "t": "Y pondré enemistad entre ti y la mujer, y entre tu simiente y la simiente suya; ésta te herirá en la cabeza, y tú le herirás en el calcañar»."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_noah": {
+      "chapter": 9,
+      "verses": [
+        {
+          "v": 8,
+          "t": "Y habló Dios a Noé y a sus hijos con él, diciendo:"
+        },
+        {
+          "v": 9,
+          "t": "«He aquí que yo establezco mi pacto con vosotros, y con vuestra simiente después de vosotros;"
+        },
+        {
+          "v": 10,
+          "t": "y con todo ser viviente que está con vosotros, de aves, de animales y de toda bestia de la tierra que está con vosotros, desde todos los que salieron del arca hasta todo animal de la tierra."
+        },
+        {
+          "v": 11,
+          "t": "Estableceré mi pacto con vosotros, y no exterminaré ya más toda carne con aguas de diluvio, ni habrá más diluvio para destruir la tierra»."
+        },
+        {
+          "v": 12,
+          "t": "Y dijo Dios: «Ésta es la señal del pacto que yo establezco entre mí y vosotros y todo ser viviente que está con vosotros, por siglos perpetuos:"
+        },
+        {
+          "v": 13,
+          "t": "Mi arco he puesto en las nubes, el cual será por señal del pacto entre mí y la tierra."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_abraham": {
+      "chapter": 15,
+      "verses": [
+        {
+          "v": 1,
+          "t": "Después de estas cosas, vino la palabra del Señor a Abram en visión, diciendo: «No temas, Abram; yo soy tu escudo, y tu galardón será sobremanera grande»."
+        },
+        {
+          "v": 2,
+          "t": "Y respondió Abram: “Señor Dios, ¿qué me darás, siendo así que ando sin hijo, y el mayordomo de mi casa es ese damasceno Eliezer?”"
+        },
+        {
+          "v": 3,
+          "t": "Dijo también Abram: «He aquí que no me has dado prole, y he aquí que será mi heredero un esclavo nacido en mi casa»."
+        },
+        {
+          "v": 4,
+          "t": "Luego vino a él palabra del Señor, diciendo: «No te heredará éste, sino un hijo tuyo, que saldrá de tus entrañas, será el que te herede»."
+        },
+        {
+          "v": 5,
+          "t": "Y lo sacó fuera, y le dijo: «Mira ahora a los cielos, y cuenta las estrellas, si las puedes contar». Y le dijo: «Así será tu descendencia»."
+        },
+        {
+          "v": 6,
+          "t": "Y creyó al Señor, y le fue contado por justicia."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_isaac": {
+      "chapter": 22,
+      "verses": [
+        {
+          "v": 9,
+          "t": "Y cuando llegaron al lugar que Dios le había dicho, edificó allí Abraham un altar, compuso la leña, ató a Isaac su hijo, y lo puso en el altar sobre la leña."
+        },
+        {
+          "v": 10,
+          "t": "Y extendió Abraham su mano y tomó el cuchillo para degollar a su hijo."
+        },
+        {
+          "v": 11,
+          "t": "Entonces el ángel del Señor le dio voces desde el cielo, y dijo: «¡Abraham, Abraham!» Y él respondió: «Aquí estoy»."
+        },
+        {
+          "v": 12,
+          "t": "Y dijo: «No extiendas tu mano sobre el muchacho, ni le hagas nada; porque ya conozco que temes a Dios, por cuanto no me rehusaste a tu hijo, tu único hijo»."
+        },
+        {
+          "v": 13,
+          "t": "Entonces alzó Abraham sus ojos y miró, y he aquí a sus espaldas un carnero trabado en un zarzal por sus cuernos; y fue Abraham y tomó el carnero, y lo ofreció en holocausto en lugar de su hijo."
+        },
+        {
+          "v": 14,
+          "t": "Y llamó Abraham el nombre de aquel lugar «El Señor proveerá». Por tanto se dice hoy: «En el monte del Señor será provisto»."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_jacob": {
+      "chapter": 28,
+      "verses": [
+        {
+          "v": 10,
+          "t": "Salió, pues, Jacob de Beerseba, y fue a Harán."
+        },
+        {
+          "v": 11,
+          "t": "Y llegó a un cierto lugar, y durmió allí, porque ya el sol se había puesto; y tomó de las piedras de aquel paraje y puso a su cabecera, y se acostó en aquel lugar."
+        },
+        {
+          "v": 12,
+          "t": "Y soñó: y he aquí una escalera que estaba apoyada en tierra, y su extremo tocaba en el cielo; y he aquí ángeles de Dios que subían y descendían por ella."
+        },
+        {
+          "v": 13,
+          "t": "Y he aquí, el Señor estaba en lo alto de ella, el cual dijo: «Yo soy el Señor, el Dios de Abraham tu padre, y el Dios de Isaac; la tierra en que estás acostado te la daré a ti y a tu descendencia."
+        },
+        {
+          "v": 14,
+          "t": "Será tu descendencia como el polvo de la tierra, y te extenderás al occidente, al oriente, al norte y al sur; y todas las familias de la tierra serán benditas en ti y en tu simiente."
+        },
+        {
+          "v": 15,
+          "t": "He aquí, yo estoy contigo, y te guardaré por dondequiera que fueres, y volveré a traerte a esta tierra; porque no te dejaré hasta que haya hecho lo que te he dicho»."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_joseph-of-egypt": {
+      "chapter": 45,
+      "verses": [
+        {
+          "v": 3,
+          "t": "Y dijo José a sus hermanos: «¡Yo soy José! ¿Vive aún mi padre?» Y sus hermanos no le pudieron responder, porque estaban turbados delante de él."
+        },
+        {
+          "v": 4,
+          "t": "Entonces dijo José a sus hermanos: «Acercaos ahora a mí, os ruego». Y ellos se acercaron. Y él dijo: “Yo soy José vuestro hermano, el que vendisteis para Egipto."
+        },
+        {
+          "v": 5,
+          "t": "Ahora, pues, no os entristezcáis, ni os pese de haberme vendido acá; porque para preservación de vida me envió Dios delante de vosotros."
+        },
+        {
+          "v": 6,
+          "t": "Pues ya ha habido dos años de hambre en medio de la tierra, y aún quedan cinco años en los cuales ni habrá arada ni siega."
+        },
+        {
+          "v": 7,
+          "t": "Y Dios me envió delante de vosotros, para preservaros posteridad sobre la tierra, y para daros vida por medio de gran liberación."
+        },
+        {
+          "v": 8,
+          "t": "Así, pues, no me enviasteis acá vosotros, sino Dios, que me ha puesto por padre de Faraón y por señor de toda su casa, y por gobernador en toda la tierra de Egipto."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_moses": {
+      "chapter": 3,
+      "verses": [
+        {
+          "v": 1,
+          "t": "Moisés apacentaba el rebaño de Jetro, su suegro, el sacerdote de Madián, y condujo el rebaño más allá del desierto, y llegó al monte de Dios, a Horeb."
+        },
+        {
+          "v": 2,
+          "t": "El ángel del Señor se le apareció en una llama de fuego en medio de una zarza. Miró, y he aquí que la zarza ardía en fuego, y la zarza no se consumía."
+        },
+        {
+          "v": 3,
+          "t": "Moisés dijo: «Iré ahora a ver esta gran visión, por qué la zarza no se quema»."
+        },
+        {
+          "v": 4,
+          "t": "Cuando el Señor vio que se acercaba a ver, Dios le llamó desde el medio de la zarza y le dijo: «¡Moisés! ¡Moisés!» Dijo: «Aquí estoy»."
+        },
+        {
+          "v": 5,
+          "t": "Él dijo: «No te acerques. Quítate las sandalias, porque el lugar que pisas es tierra santa»."
+        },
+        {
+          "v": 6,
+          "t": "Además, dijo: «Yo soy el Dios de tu padre, el Dios de Abraham, el Dios de Isaac y el Dios de Jacob». Moisés ocultó su rostro porque tenía miedo de mirar a Dios."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_passover": {
+      "chapter": 12,
+      "verses": [
+        {
+          "v": 21,
+          "t": "Entonces Moisés llamó a todos los ancianos de Israel y les dijo: “Id y tomad corderos según vuestras familias y sacrificad la Pascua."
+        },
+        {
+          "v": 22,
+          "t": "Tomaréis un manojo de hisopo, lo mojaréis en la sangre que está en la vasija, y untaréis el dintel y los dos postes de la puerta con la sangre que está en la vasija. Ninguno de vosotros saldrá por la puerta de su casa hasta la mañana."
+        },
+        {
+          "v": 23,
+          "t": "Porque el Señor pasará para herir a los egipcios; y cuando vea la sangre en el dintel y en los dos postes de la puerta, el Señor pasará por alto la puerta, y no permitirá que el destructor entre en vuestras casas para heriros."
+        },
+        {
+          "v": 24,
+          "t": "Guardaréis esto como una ordenanza para vosotros y para vuestros hijos para siempre."
+        },
+        {
+          "v": 25,
+          "t": "Y sucederá que cuando lleguéis a la tierra que el Señor os dará, tal como ha prometido, observaréis este rito."
+        },
+        {
+          "v": 26,
+          "t": "Y sucederá que cuando vuestros hijos os pregunten: ‘¿Qué significa este rito para vosotros?’"
+        },
+        {
+          "v": 27,
+          "t": "Diréis: ‘Es el sacrificio de la Pascua del Señor, el cual pasó por alto las casas de los hijos de Israel en Egipto, cuando hirió a los egipcios y libró nuestras casas’”. El pueblo inclinó la cabeza y adoró."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_joshua": {
+      "chapter": 6,
+      "verses": [
+        {
+          "v": 15,
+          "t": "Al séptimo día se levantaron al despuntar el alba, y dieron vuelta a la ciudad de la misma manera siete veces; solamente este día dieron siete vueltas alrededor de ella."
+        },
+        {
+          "v": 16,
+          "t": "Y cuando los sacerdotes tocaron las bocinas por séptima vez, Josué dijo al pueblo: «¡Gritad, porque el Señor os ha entregado la ciudad!"
+        },
+        {
+          "v": 17,
+          "t": "Y la ciudad será anatema al Señor, ella con todas las cosas que están en ella; solamente Rahab la prostituta vivirá, con todos los que estén en casa con ella, por cuanto escondió a los mensajeros que enviamos."
+        },
+        {
+          "v": 18,
+          "t": "Pero vosotros guardaos del anatema; ni toquéis, ni toméis alguna cosa del anatema, no sea que hagáis anatema el campamento de Israel, y lo turbéis."
+        },
+        {
+          "v": 19,
+          "t": "Mas toda la plata y el oro, y los utensilios de bronce y de hierro, sean consagrados al Señor, y entren en el tesoro del Señor»."
+        },
+        {
+          "v": 20,
+          "t": "Entonces el pueblo gritó, y los sacerdotes tocaron las bocinas; y aconteció que cuando el pueblo hubo oído el sonido de la bocina, gritó con gran estruendo, y el muro se derrumbó. El pueblo subió luego a la ciudad, cada uno derecho hacia adelante, y la tomaron."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_ruth": {
+      "chapter": 4,
+      "verses": [
+        {
+          "v": 13,
+          "t": "Booz tomó a Rut y ella fue su mujer; se llegó a ella, y el Señor le permitió concebir, y dio a luz un hijo."
+        },
+        {
+          "v": 14,
+          "t": "Las mujeres dijeron a Noemí: «Bendito sea el Señor, que no te ha dejado hoy sin redentor. Que su nombre sea famoso en Israel."
+        },
+        {
+          "v": 15,
+          "t": "Él será para ti un restaurador de la vida y te sostendrá en tu vejez; porque tu nuera, que te ama, que es mejor para ti que siete hijos, lo ha dado a luz»."
+        },
+        {
+          "v": 16,
+          "t": "Noemí tomó al niño, lo puso en su seno y lo amamantó."
+        },
+        {
+          "v": 17,
+          "t": "Las mujeres, sus vecinas, le pusieron un nombre, diciendo: «Le ha nacido un hijo a Noemí». Le pusieron el nombre de Obed. Es el padre de Jesé, el padre de David."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_samuel": {
+      "chapter": 3,
+      "verses": [
+        {
+          "v": 1,
+          "t": "El joven Samuel servía al Señor a las órdenes de Elí. En aquellos días la palabra del Señor escaseaba y no eran frecuentes las visiones."
+        },
+        {
+          "v": 2,
+          "t": "Cierto día, Elí estaba acostado en su habitación (sus ojos empezaban a debilitarse y no podía ver)."
+        },
+        {
+          "v": 3,
+          "t": "La lámpara de Dios aún no se había apagado, y Samuel estaba acostado en el templo del Señor, donde se encontraba el arca de Dios."
+        },
+        {
+          "v": 4,
+          "t": "El Señor llamó a Samuel, y él respondió: «Aquí estoy»."
+        },
+        {
+          "v": 5,
+          "t": "Corrió a donde estaba Elí y le dijo: «Aquí estoy, porque me has llamado». Elí dijo: «Yo no te he llamado; vuelve a acostarte». Y él se fue a acostar."
+        },
+        {
+          "v": 6,
+          "t": "El Señor volvió a llamar: «¡Samuel!». Samuel se levantó, fue a donde estaba Elí y dijo: «Aquí estoy, porque me has llamado». Respondió él: «Hijo mío, yo no te he llamado; vuelve a acostarte»."
+        },
+        {
+          "v": 7,
+          "t": "Samuel aún no conocía al Señor, ni se le había revelado todavía la palabra del Señor."
+        },
+        {
+          "v": 8,
+          "t": "El Señor llamó a Samuel por tercera vez. Él se levantó, fue a Elí y dijo: «Aquí estoy, porque me has llamado». Entonces Elí comprendió que el Señor llamaba al joven."
+        },
+        {
+          "v": 9,
+          "t": "Por eso Elí dijo a Samuel: «Ve y acuéstate. Si te llama, dirás: «Habla, Señor, que tu siervo escucha»». Samuel se fue y se acostó en su sitio."
+        },
+        {
+          "v": 10,
+          "t": "El Señor se presentó y llamó como las otras veces: «¡Samuel! ¡Samuel!». Entonces Samuel dijo: «Habla, que tu siervo escucha»."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_jesse": {
+      "chapter": 11,
+      "verses": [
+        {
+          "v": 1,
+          "t": "Saldrá un vástago del tronco de Jesé, y un renuevo brotará de sus raíces."
+        },
+        {
+          "v": 2,
+          "t": "Y reposará sobre él el Espíritu del Señor: espíritu de sabiduría y de inteligencia, espíritu de consejo y de poder, espíritu de conocimiento y de temor del Señor."
+        },
+        {
+          "v": 3,
+          "t": "Y le hará entender diligente en el temor del Señor. No juzgará según la vista de sus ojos, ni sentenciará por lo que oigan sus oídos;"
+        },
+        {
+          "v": 4,
+          "t": "sino que juzgará con justicia a los pobres, y decidirá con equidad por los mansos de la tierra. Herirá la tierra con la vara de su boca, y con el espíritu de sus labios matará al impío."
+        },
+        {
+          "v": 5,
+          "t": "Y será la justicia cinto de sus lomos, y la fidelidad ceñidor de su cintura."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_david": {
+      "chapter": 16,
+      "verses": [
+        {
+          "v": 6,
+          "t": "Cuando llegaron, vio a Eliab y pensó: «Sin duda, el ungido del Señor está ante él»."
+        },
+        {
+          "v": 7,
+          "t": "Pero el Señor dijo a Samuel: «No mires a su apariencia ni a lo elevado de su estatura, porque yo lo he descartado; pues Dios no ve como ve el hombre; porque el hombre mira lo que está ante sus ojos, pero el Señor mira el corazón»."
+        },
+        {
+          "v": 8,
+          "t": "Jesé llamó a Abinadab y lo hizo pasar ante Samuel, el cual dijo: «Tampoco a este ha elegido el Señor»."
+        },
+        {
+          "v": 9,
+          "t": "Hizo pasar Jesé a Sama, y Samuel dijo: «Tampoco a este ha elegido el Señor»."
+        },
+        {
+          "v": 10,
+          "t": "Hizo pasar Jesé a sus siete hijos ante Samuel, pero Samuel dijo a Jesé: «El Señor no ha elegido a ninguno de estos»."
+        },
+        {
+          "v": 11,
+          "t": "Entonces Samuel preguntó a Jesé: «¿Están aquí todos tus muchachos?». Él respondió: «Queda aún el más joven, que está pastoreando las ovejas». Samuel dijo a Jesé: «Manda a buscarlo, porque no nos sentaremos a la mesa hasta que él venga»."
+        },
+        {
+          "v": 12,
+          "t": "Mandó, pues, a buscarlo y lo hizo entrar. Era rubicundo, de bellos ojos y de hermosa presencia. Entonces el Señor dijo: «¡Levántate y úngelo, porque este es!»."
+        },
+        {
+          "v": 13,
+          "t": "Samuel tomó el cuerno de aceite y lo ungió en medio de sus hermanos. Y desde aquel día en adelante, el Espíritu del Señor vino con poder sobre David. Luego Samuel se levantó y regresó a Ramá."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_solomon": {
+      "chapter": 3,
+      "verses": [
+        {
+          "v": 5,
+          "t": "Y se apareció el Señor a Salomón en Gabaón una noche en sueños, y le dijo Dios: «Pedid lo que queráis que yo os dé»."
+        },
+        {
+          "v": 6,
+          "t": "Y Salomón dijo: «Vos habéis hecho gran misericordia a vuestro siervo David mi padre, según él anduvo delante de vos en verdad, en justicia y en rectitud de corazón para con vos; y vos le habéis guardado esta vuestra gran misericordia, al darle un hijo que se sentase en su trono, como sucede hoy."
+        },
+        {
+          "v": 7,
+          "t": "Ahora pues, Señor Dios mío, vos habéis puesto a vuestro siervo por rey en lugar de David mi padre; y yo soy un joven pequeño, que no sé cómo entrar ni salir."
+        },
+        {
+          "v": 8,
+          "t": "Y vuestro siervo está en medio de vuestro pueblo al cual vos escogisteis; un pueblo tan grande que no se puede contar ni numerar por su multitud."
+        },
+        {
+          "v": 9,
+          "t": "Dad, pues, a vuestro siervo un corazón dócil para juzgar a vuestro pueblo, y para discernir entre el bien y el mal; porque ¿quién podrá gobernar este vuestro pueblo tan grande?»."
+        },
+        {
+          "v": 10,
+          "t": "Y agradó esta petición delante del Señor, que Salomón hubiese pedido esto."
+        },
+        {
+          "v": 11,
+          "t": "Y le dijo Dios: «Porque habéis pedido esto, y no pedisteis para vos muchos días, ni pedisteis para vos riquezas, ni pedisteis la vida de vuestros enemigos, sino que demandasteis para vos inteligencia para oír juicio,"
+        },
+        {
+          "v": 12,
+          "t": "he aquí lo he hecho conforme a vuestras palabras; he aquí que os he dado un corazón sabio y entendido, tanto que no ha habido antes de vos otro como vos, ni después de vos se levantará otro como vos."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_elijah": {
+      "chapter": 19,
+      "verses": [
+        {
+          "v": 9,
+          "t": "Y allí se metió en una cueva, donde pasó la noche. Y vino a él palabra del Señor, el cual le dijo: «¿Qué haces aquí, Elías?»."
+        },
+        {
+          "v": 10,
+          "t": "Él respondió: «He sentido un vivo celo por el Señor Dios de los Ejércitos; porque los hijos de Israel han dejado vuestro pacto, han derribado vuestros altares, y han matado a espada a vuestros profetas; y solo yo he quedado, y me buscan para quitarme la vida»."
+        },
+        {
+          "v": 11,
+          "t": "Él le dijo: «Sal fuera, y ponte en el monte delante del Señor». Y he aquí que el Señor pasaba, y un grande y poderoso viento rompía los montes, y quebraba las peñas delante del Señor; pero el Señor no estaba en el viento. Y tras el viento un terremoto; pero el Señor no estaba en el terremoto."
+        },
+        {
+          "v": 12,
+          "t": "Y tras el terremoto un fuego; pero el Señor no estaba en el fuego. Y tras el fuego un silbo apacible y delicado."
+        },
+        {
+          "v": 13,
+          "t": "Y cuando lo oyó Elías, cubrió su rostro con su manto, y salió y se puso a la puerta de la cueva. Y he aquí vino a él una voz, diciendo: «¿Qué haces aquí, Elías?»."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_jonah": {
+      "chapter": 3,
+      "verses": [
+        {
+          "v": 1,
+          "t": "La palabra del Señor llegó a Jonás por segunda vez, diciendo:"
+        },
+        {
+          "v": 2,
+          "t": "«Levántate, ve a Nínive, aquella gran ciudad, y proclama en ella el mensaje que yo te daré»."
+        },
+        {
+          "v": 3,
+          "t": "Jonás se levantó y fue a Nínive, conforme a la palabra del Señor. Nínive era una ciudad tan grande que se requerían tres días para recorrerla."
+        },
+        {
+          "v": 4,
+          "t": "Jonás comenzó a entrar en la ciudad el primer día de camino, y pregonaba diciendo: «¡Dentro de cuarenta días Nínive será destruida!»."
+        },
+        {
+          "v": 5,
+          "t": "Y los hombres de Nínive creyeron a Dios, proclamaron ayuno y se vistieron de cilicio desde el mayor hasta el menor de ellos."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_isaiah": {
+      "chapter": 7,
+      "verses": [
+        {
+          "v": 10,
+          "t": "Habló más el Señor a Acaz, diciendo:"
+        },
+        {
+          "v": 11,
+          "t": "«Pide para ti señal del Señor tu Dios, demandándola ya sea de lo profundo, o de lo alto»."
+        },
+        {
+          "v": 12,
+          "t": "Y respondió Acaz: «No pediré, y no tentaré al Señor»."
+        },
+        {
+          "v": 13,
+          "t": "Dijo entonces Isaías: “Oíd ahora, casa de David. ¿Os es poco el ser molestos a los hombres, sino que también lo seáis a mi Dios?"
+        },
+        {
+          "v": 14,
+          "t": "Por tanto, el Señor mismo os dará señal: He aquí que la virgen concebirá y dará a luz un hijo, y llamará su nombre Emanuel."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_jeremiah": {
+      "chapter": 33,
+      "verses": [
+        {
+          "v": 14,
+          "t": "“He aquí que vienen días — dice el Señor — en que cumpliré la buena palabra que he dicho sobre la casa de Israel y sobre la casa de Judá."
+        },
+        {
+          "v": 15,
+          "t": "«En aquellos días y en aquella época, Haré que crezca una rama de justicia hasta David. Hará justicia y rectitud en la tierra."
+        },
+        {
+          "v": 16,
+          "t": "En esos días Judá se salvará, y Jerusalén habitará con seguridad. Este es el nombre por el que será llamada: el Señor nuestra justicia»."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_daniel": {
+      "chapter": 7,
+      "verses": [
+        {
+          "v": 13,
+          "t": "“Miraba yo en la visión de la noche, y he aquí con las nubes del cielo venía uno como un hijo de hombre, que vino hasta el Anciano de Días, y le hicieron acercarse delante de él."
+        },
+        {
+          "v": 14,
+          "t": "Y le fue dado dominio, gloria y reino, para que todos los pueblos, naciones y lenguas le sirvieran. Su dominio es dominio eterno, que nunca pasará, y su reino uno que no será destruido."
+        }
+      ],
+      "source": "Santa Biblia libre para el mundo, «Yahvé» se lee «el Señor» · Dominio público"
+    },
+    "jesse_genealogy": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 1,
+          "t": "Genealogía de Jesu-Cristo, hijo de David, hijo de Abraham."
+        },
+        {
+          "v": 2,
+          "t": "Abraham engendró a Isaac. Isaac engendró a Jacob. Jacob engendró a Judá, y a sus hermanos."
+        },
+        {
+          "v": 3,
+          "t": "Judá engendró de Tamar a Fares y a Zara. Fares engendró a Esrom. Esrom engendró a Aram."
+        },
+        {
+          "v": 4,
+          "t": "Aram engendró a Aminadab. Aminadab engendró a Naasón. Naasón engendró a Salmón."
+        },
+        {
+          "v": 5,
+          "t": "Salmón engendró de Rahab a Booz. Booz engendró de Rut a Obed. Obed engendró a Jesé. Jesé engendró al rey David."
+        },
+        {
+          "v": 6,
+          "t": "El rey David engendró a Salomón de la que fue mujer de Urías."
+        }
+      ]
+    },
+    "jesse_joseph": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 18,
+          "t": "Pero el nacimiento de Cristo fue de esta manera: Estando desposada su madre María con José, sin que antes hubiesen estado juntos, se halló que había concebido en su seno por obra del Espíritu Santo."
+        },
+        {
+          "v": 19,
+          "t": "Mas José su esposo, siendo, como era, justo, y no queriendo infamarla, deliberó dejarla secretamente."
+        },
+        {
+          "v": 20,
+          "t": "Estando él en este pensamiento, he aquí que un ángel del Señor le apareció en sueños, diciendo: José hijo de David, no tengas recelo en recibir a María tu esposa en tu casa; porque lo que se ha engendrado en su vientre, es obra del Espíritu Santo."
+        },
+        {
+          "v": 21,
+          "t": "Así que parirá un hijo, a quien pondrás por nombre Jesús; pues él es el que ha de salvar a su pueblo o librarle de sus pecados."
+        },
+        {
+          "v": 22,
+          "t": "Todo lo cual se hizo en cumplimiento de lo que pronunció el Señor por el Profeta que dice:"
+        },
+        {
+          "v": 23,
+          "t": "Sabed que una virgen concebirá y parirá un hijo, a quien pondrán por nombre Emanuel, que traducido significa Dios con nosotros."
+        },
+        {
+          "v": 24,
+          "t": "Con eso José, al despertarse, hizo lo que le mandó el ángel del Señor, y recibió a su esposa."
+        }
+      ]
+    },
+    "jesse_zechariah": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 11,
+          "t": "Entonces se le apareció a Zacarías un ángel del Señor, puesto en pie a la derecha del altar del incienso."
+        },
+        {
+          "v": 12,
+          "t": "Con cuya vista se estremeció Zacarías, y quedó sobrecogido de espanto."
+        },
+        {
+          "v": 13,
+          "t": "Mas el ángel le dijo: No temas, Zacarías, pues tu oración ha sido bien despachada: tú verás al Mesías; y tu mujer Isabel te parirá un hijo, que será su precursor, a quien pondrás por nombre Juan:"
+        },
+        {
+          "v": 14,
+          "t": "el cual será para ti objeto de gozo y de júbilo, y muchos se regocijarán en su nacimiento;"
+        },
+        {
+          "v": 15,
+          "t": "porque ha de ser grande en la presencia del Señor. No beberá vino ni cosa que pueda embriagar, y será lleno del Espíritu Santo ya desde el seno de su madre;"
+        },
+        {
+          "v": 16,
+          "t": "y convertirá a muchos de los hijos de Israel al Señor Dios suyo:"
+        },
+        {
+          "v": 17,
+          "t": "delante del cual irá él, revestido del espíritu y de la virtud o celo de Elías, para reunir los corazones de los padres o patriarcas con los de los hijos, y conducir los incrédulos a la prudencia y fe de los antiguos justos, a fin de preparar al Señor un pueblo perfecto."
+        }
+      ]
+    },
+    "jesse_mary": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 26,
+          "t": "Estando ya Isabel en su sexto mes, envió Dios al ángel Gabriel a Nazaret, ciudad de Galilea,"
+        },
+        {
+          "v": 27,
+          "t": "a una virgen desposada con cierto varón de la casa de David, llamado José, y el nombre de la virgen era María."
+        },
+        {
+          "v": 28,
+          "t": "Y habiendo entrado el ángel a donde ella estaba, le dijo: Dios te salve ¡oh llena de gracia! el Señor es contigo: bendita tú eres entre todas las mujeres."
+        },
+        {
+          "v": 29,
+          "t": "Al oír tales palabras la virgen se turbó, y púsose a considerar que significaría una tal salutación."
+        },
+        {
+          "v": 30,
+          "t": "Mas el ángel le dijo: ¡Oh María! no temas, porque has hallado gracia en los ojos de Dios."
+        },
+        {
+          "v": 31,
+          "t": "Sábete que has de concebir en tu seno, y parirás un hijo, a quien pondrás por nombre Jesús."
+        },
+        {
+          "v": 32,
+          "t": "Este será grande, y será llamado Hijo del Altísimo, al cual el Señor Dios dará el trono de su padre David; y reinará en la casa de Jacob eternamente,"
+        },
+        {
+          "v": 33,
+          "t": "y su reino no tendrá fin."
+        },
+        {
+          "v": 34,
+          "t": "Pero María dijo al ángel: ¿Cómo ha de ser eso? pues yo no conozco ni jamás conoceré varón alguno."
+        },
+        {
+          "v": 35,
+          "t": "El ángel en respuesta le dijo: El Espíritu Santo descenderá sobre ti, y la virtud del Altísimo te cubrirá con su sombra, o fecundará. Por cuya causa el fruto santo que de ti nacerá, será llamado Hijo de Dios."
+        },
+        {
+          "v": 36,
+          "t": "Y ahí tienes a tu parienta Isabel, que en su vejez ha concebido también un hijo; y la que se llamaba estéril, hoy cuenta ya el sexto mes:"
+        },
+        {
+          "v": 37,
+          "t": "porque para Dios nada es imposible."
+        },
+        {
+          "v": 38,
+          "t": "Entonces dijo María: He aquí la esclava del Señor, hágase en mí según tu palabra. Y en seguida el ángel desapareciendo se retiró de su presencia."
+        }
+      ]
+    },
+    "jesse_elizabeth": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 39,
+          "t": "Por aquellos días partió María, y se fue apresuradamente a las montañas de Judea a una ciudad de la tribu de Judá;"
+        },
+        {
+          "v": 40,
+          "t": "y habiendo entrado en la casa de Zacarías, saludó a Isabel."
+        },
+        {
+          "v": 41,
+          "t": "Lo mismo fue oír Isabel la salutación de María que la criatura, o el niño Juan, dio saltos de placer en su vientre; y Isabel se sintió llena del Espíritu Santo;"
+        },
+        {
+          "v": 42,
+          "t": "y exclamando en alta voz, dijo a María: Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre."
+        },
+        {
+          "v": 43,
+          "t": "Y ¿de dónde a mí tanto bien que venga la madre de mi Señor a visitarme?"
+        },
+        {
+          "v": 44,
+          "t": "Pues lo mismo fue penetrar la voz de tu salutación en mis oídos, que dar saltos de júbilo la criatura en mi vientre."
+        },
+        {
+          "v": 45,
+          "t": "¡Oh bienaventurada tú que has creído! porque se cumplirán sin falta las cosas que se te han dicho de parte del Señor."
+        }
+      ]
+    },
+    "jesse_magnificat": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 46,
+          "t": "Entonces María dijo: Mi alma glorifica al Señor;"
+        },
+        {
+          "v": 47,
+          "t": "y mi espíritu está trasportado de gozo en el Dios salvador mío."
+        },
+        {
+          "v": 48,
+          "t": "Porque ha puesto los ojos en la bajeza de su esclava: por tanto ya desde ahora me llamarán bienaventurada todas las generaciones."
+        },
+        {
+          "v": 49,
+          "t": "Porque ha hecho en mí cosas grandes aquel que es todopoderoso, cuyo nombre es santo;"
+        },
+        {
+          "v": 50,
+          "t": "y cuya misericordia se derrama de generación en generación sobre los que le temen."
+        },
+        {
+          "v": 51,
+          "t": "Hizo alarde del poder de su brazo: deshizo las miras del corazón de los soberbios."
+        },
+        {
+          "v": 52,
+          "t": "Derribó del solio a los poderosos, y ensalzó a los humildes."
+        },
+        {
+          "v": 53,
+          "t": "Colmó de bienes a los hambrientos, y a los ricos los despidió sin nada."
+        },
+        {
+          "v": 54,
+          "t": "Acordándose de su misericordia, acogió a Israel su siervo;"
+        },
+        {
+          "v": 55,
+          "t": "según la promesa que hizo a nuestros padres, a Abraham y a su descendencia por los siglos de los siglos."
+        }
+      ]
+    },
+    "jesse_john-the-baptist": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 57,
+          "t": "Entre tanto le llegó a Isabel el tiempo de su alumbramiento, y dio a luz un hijo."
+        },
+        {
+          "v": 58,
+          "t": "Supieron sus vecinos y parientes la gran misericordia que Dios le había hecho, y se congratulaban con ella."
+        },
+        {
+          "v": 59,
+          "t": "El día octavo vinieron a la circuncisión del niño, y llamábanle Zacarías, del nombre de su padre."
+        },
+        {
+          "v": 60,
+          "t": "Pero su madre, oponiéndose, dijo: No por cierto, sino que se ha de llamar Juan."
+        },
+        {
+          "v": 61,
+          "t": "Dijéronle: ¿No ves que nadie hay en tu familia que tenga ese nombre?"
+        },
+        {
+          "v": 62,
+          "t": "Al mismo tiempo preguntaban por señas al padre del niño cómo quería que se le llamase."
+        },
+        {
+          "v": 63,
+          "t": "Y él pidiendo la tablilla o recado de escribir, escribió así: Juan es su nombre. Lo que llenó a todos de admiración."
+        },
+        {
+          "v": 64,
+          "t": "Y al mismo punto recobró el habla y uso de la lengua, y empezó a bendecir a Dios."
+        },
+        {
+          "v": 65,
+          "t": "Con lo que un santo temor se apoderó de todas las gentes comarcanas: y divulgáronse todos estos sucesos por todo el país de las montañas de Judea;"
+        },
+        {
+          "v": 66,
+          "t": "y cuantos los oían, los meditaban en su corazón, diciéndose unos a otros: ¿Quién pensáis ha de ser este niño? Porque verdaderamente la mano del Señor estaba con él."
+        }
+      ]
+    },
+    "jesse_jesus": {
+      "chapter": 1,
+      "verses": [
+        {
+          "v": 76,
+          "t": "Y tú ¡oh niño! tú serás llamado el Profeta del Altísimo; porque irás delante del Señor a preparar sus caminos,"
+        },
+        {
+          "v": 77,
+          "t": "enseñando la ciencia de la salvación a su pueblo, para que obtenga el perdón de sus pecados,"
+        },
+        {
+          "v": 78,
+          "t": "por las entrañas misericordiosas de nuestro Dios, que ha hecho que ese Sol naciente ha venido a visitarnos de lo alto del cielo,"
+        },
+        {
+          "v": 79,
+          "t": "para alumbrar a los que yacen en las tinieblas y en la sombra de la muerte; para enderezar nuestros pasos por el camino de la paz."
         }
       ]
     }

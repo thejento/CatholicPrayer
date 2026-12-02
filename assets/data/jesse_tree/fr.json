@@ -1,0 +1,189 @@
+{
+  "language": "fr",
+  "title": "L’arbre de Jessé",
+  "summary": "Une dévotion de l’Avent : une figure par jour, de la Création à la naissance de Jésus.",
+  "sections": [
+    {
+      "heading": "D’où vient le nom",
+      "text": "Le prophète Isaïe a promis : « Un rameau sortira du tronc de Jessé » (Isaïe 11,1). Jessé était le père du roi David, et Jésus est né de la famille de David. Dès le Moyen Âge, les artistes ont représenté cette promesse par un arbre qui pousse de Jessé, avec les ancêtres de Jésus dans ses branches. Les vitraux de la cathédrale de Chartres et de la basilique de Saint-Denis en sont des exemples célèbres."
+    },
+    {
+      "heading": "Une coutume de l’Avent",
+      "text": "Beaucoup de familles, d’écoles et de paroisses préparent un arbre de Jessé pendant l’Avent. Chaque jour, on lit un passage de la Bible et on accroche un petit symbole à une branche. Jour après jour, l’histoire de la promesse de Dieu grandit sur l’arbre, de la Création à la naissance de Jésus."
+    },
+    {
+      "heading": "L’utiliser dans l’application",
+      "text": "Du premier dimanche de l’Avent au 24 décembre, l’écran d’accueil montre la figure du jour. Lisez le passage, regardez le symbole et dites la courte prière : cela prend quelques minutes. Les enfants peuvent dessiner le symbole et l’accrocher à une branche à la maison. Du 17 au 24 décembre, les lectures sont les Évangiles des messes de ces jours. Quand l’Avent est court, deux figures partagent un jour."
+    }
+  ],
+  "figures": {
+    "creation": {
+      "name": "La Création",
+      "reference": "Genèse 1,1-5",
+      "reflection": "Avant toute chose, Dieu parle, et la lumière est. L’histoire de l’arbre de Jessé commence ici : tout ce qui existe vient de la parole de Dieu, et Dieu voit que cela est bon.",
+      "prayer": "Dieu, créateur de toutes choses, ouvre mes yeux à la lumière que tu donnes chaque jour."
+    },
+    "adam-and-eve": {
+      "name": "Adam et Ève",
+      "reference": "Genèse 3,9-15",
+      "reflection": "Le premier homme et la première femme se détournent de Dieu et se cachent. Pourtant Dieu vient les chercher, et il promet que la descendance de la femme écrasera un jour la tête du serpent. Les chrétiens y voient la première annonce d’un Sauveur.",
+      "prayer": "Seigneur, quand je me cache de toi, viens me chercher, et apprends-moi à croire à ta promesse."
+    },
+    "noah": {
+      "name": "Noé",
+      "reference": "Genèse 9,8-13",
+      "reflection": "Après le déluge, Dieu fait alliance avec Noé et avec tout être vivant, et il pose l’arc-en-ciel dans les nuages comme signe. Dieu n’abandonne pas le monde.",
+      "prayer": "Dieu fidèle, quand je vois un arc-en-ciel, rappelle-moi que tu tiens tes promesses."
+    },
+    "abraham": {
+      "name": "Abraham",
+      "reference": "Genèse 15,1-6",
+      "reflection": "Dieu demande à Abram, un vieil homme sans enfant, de lever les yeux et de compter les étoiles : telle sera sa descendance. Abram croit, et il devient le père du peuple dont naîtra Jésus.",
+      "prayer": "Dieu d’Abraham, donne-moi une foi qui te fait confiance même quand je ne vois pas le chemin."
+    },
+    "isaac": {
+      "name": "Isaac",
+      "reference": "Genèse 22,9-14",
+      "reflection": "Abraham est prêt à donner à Dieu jusqu’à son fils Isaac, l’enfant de la promesse. Dieu arrête sa main et lui donne un bélier à la place. L’Église voit en Isaac, qui portait le bois sur la montagne, une image de Jésus portant la croix.",
+      "prayer": "Seigneur, tu nous donnes ce dont nous avons besoin ; aide-moi à te donner ce qui m’est le plus cher."
+    },
+    "jacob": {
+      "name": "Jacob",
+      "reference": "Genèse 28,10-15",
+      "reflection": "Jacob, loin de chez lui, dort avec une pierre pour oreiller. En songe, il voit une échelle qui relie la terre au ciel, et il entend Dieu lui promettre d’être avec lui partout où il ira.",
+      "prayer": "Dieu de Jacob, sois avec moi partout où je vais, et ramène-moi vers toi."
+    },
+    "joseph-of-egypt": {
+      "name": "Joseph, fils de Jacob",
+      "reference": "Genèse 45,3-8",
+      "reflection": "Par jalousie, les frères de Joseph l’ont vendu comme esclave. Des années plus tard, devenu gouverneur de l’Égypte, il leur pardonne et sauve sa famille de la famine : Dieu a tiré un bien du mal qu’ils lui ont fait.",
+      "prayer": "Seigneur, donne-moi un cœur qui pardonne, et la confiance que tu peux tirer un bien de chaque blessure."
+    },
+    "moses": {
+      "name": "Moïse",
+      "reference": "Exode 3,1-6",
+      "reflection": "Alors qu’il garde le troupeau, Moïse voit un buisson qui brûle sans se consumer. Dieu l’appelle par son nom et l’envoie libérer son peuple de l’esclavage en Égypte. Plus tard, Dieu donne la Loi au peuple par lui.",
+      "prayer": "Dieu saint, tu m’appelles par mon nom ; aide-moi à écouter et à répondre : me voici."
+    },
+    "passover": {
+      "name": "L’agneau pascal",
+      "reference": "Exode 12,21-27",
+      "reflection": "La nuit où ils quittent l’Égypte, chaque famille d’Israël partage un agneau et marque sa porte de son sang, et la mort passe sans s’arrêter devant leurs maisons. Jésus, l’Agneau de Dieu, donne sa vie à la Pâque pour nous libérer.",
+      "prayer": "Agneau de Dieu, qui enlèves le péché du monde, prends pitié de nous."
+    },
+    "joshua": {
+      "name": "Josué",
+      "reference": "Josué 6,15-20",
+      "reflection": "Après quarante ans dans le désert, Josué conduit le peuple dans la terre promise. À Jéricho, les prêtres sonnent de la trompette, le peuple pousse un cri, et les murailles tombent : la victoire appartient à Dieu.",
+      "prayer": "Seigneur, conduis-moi vers tes promesses, et fais que je m’appuie sur ta force plutôt que sur la mienne."
+    },
+    "ruth": {
+      "name": "Ruth",
+      "reference": "Ruth 4,13-17",
+      "reflection": "Ruth, une étrangère venue de Moab, reste fidèle à sa belle-mère Noémi et fait du peuple de Noémi son peuple. Elle épouse Booz, et leur fils Obed est le grand-père du roi David : une étrangère entre dans la famille de Jésus.",
+      "prayer": "Dieu fidèle, rends-moi fidèle à ceux que tu me confies, et ouvre ma porte à l’étranger."
+    },
+    "samuel": {
+      "name": "Samuel",
+      "reference": "1 Samuel 3,1-10",
+      "reflection": "Le jeune Samuel sert dans la maison de Dieu. Trois fois, il entend son nom dans la nuit et court vers le prêtre Héli, jusqu’à ce qu’Héli comprenne que c’est Dieu qui appelle. Samuel répond : parle, ton serviteur écoute.",
+      "prayer": "Parle, Seigneur, ton serviteur écoute."
+    },
+    "jesse": {
+      "name": "Jessé",
+      "reference": "Isaïe 11,1-5",
+      "reflection": "Jessé de Bethléem est le père du roi David. Isaïe promet qu’un rameau sortira du tronc de Jessé : quand la lignée royale de David semble coupée, Dieu suscitera un nouveau roi, rempli de l’Esprit. C’est l’arbre qui donne son nom à l’arbre de Jessé.",
+      "prayer": "Viens, Seigneur Jésus, rameau sorti du tronc de Jessé, et remplis-nous de ton Esprit."
+    },
+    "david": {
+      "name": "David",
+      "reference": "1 Samuel 16,6-13",
+      "reflection": "Samuel vient chez Jessé pour oindre un roi. Dieu ne choisit pas les frères aînés, mais le plus jeune, le berger David, car Dieu regarde le cœur. David chantera Dieu sur sa harpe, et Jésus sera appelé Fils de David.",
+      "prayer": "Seigneur, tu regardes le cœur : que mon cœur te plaise."
+    },
+    "solomon": {
+      "name": "Salomon",
+      "reference": "1 Rois 3,5-12",
+      "reflection": "Quand Dieu invite le jeune roi Salomon à demander ce qu’il veut, il ne demande ni la richesse ni une longue vie, mais un cœur sage et intelligent. Salomon bâtit le Temple de Jérusalem, la maison de Dieu au milieu de son peuple.",
+      "prayer": "Dieu de sagesse, donne-moi un cœur qui comprend, pour discerner ce qui est juste."
+    },
+    "elijah": {
+      "name": "Élie",
+      "reference": "1 Rois 19,9-13",
+      "reflection": "Le prophète Élie a fait descendre le feu sur l’autel pour montrer au peuple le vrai Dieu. Plus tard, épuisé, il attend Dieu sur la montagne. Dieu n’est pas dans le vent, ni dans le tremblement de terre, ni dans le feu, mais dans une brise légère.",
+      "prayer": "Seigneur, apaise mon cœur, pour que je t’entende dans le silence."
+    },
+    "jonah": {
+      "name": "Jonas",
+      "reference": "Jonas 3,1-5",
+      "reflection": "Jonas a d’abord fui l’appel de Dieu et passé trois jours dans le ventre d’un grand poisson. Envoyé une seconde fois, il prêche à Ninive, et toute la ville revient à Dieu. Jésus a parlé du signe de Jonas en annonçant sa résurrection.",
+      "prayer": "Dieu de miséricorde, quand je te fuis, appelle-moi encore, et ramène mon cœur vers toi."
+    },
+    "isaiah": {
+      "name": "Isaïe",
+      "reference": "Isaïe 7,10-14",
+      "reflection": "Le prophète Isaïe donne au roi un signe de la part de Dieu : la Vierge enfantera un fils et lui donnera le nom d’Emmanuel, qui signifie Dieu avec nous. Saint Matthieu voit cette promesse accomplie dans la naissance de Jésus.",
+      "prayer": "Viens, Emmanuel, Dieu avec nous, et demeure avec nous."
+    },
+    "jeremiah": {
+      "name": "Jérémie",
+      "reference": "Jérémie 33,14-16",
+      "reflection": "Jérémie a vu un jour un potier refaire un vase d’argile, et il a compris que Dieu peut renouveler son peuple. Dans des temps sombres pour Jérusalem, il annonce des jours d’espérance : un germe juste poussera pour David. L’Église lit cette promesse au début de l’Avent.",
+      "prayer": "Seigneur, façonne-moi comme l’argile dans tes mains, et renouvelle mon cœur."
+    },
+    "daniel": {
+      "name": "Daniel",
+      "reference": "Daniel 7,13-14",
+      "reflection": "Daniel reste fidèle à Dieu loin de son pays, jusque dans la fosse aux lions. Dans une vision, il voit venir sur les nuées comme un Fils d’homme, qui reçoit un règne qui n’aura pas de fin. Jésus se dit lui-même le Fils de l’homme.",
+      "prayer": "Seigneur, garde-moi fidèle à toi, et que ton règne vienne."
+    },
+    "genealogy": {
+      "name": "La famille de Jésus",
+      "reference": "Matthieu 1,1-6",
+      "reflection": "Le 17 décembre, l’Église lit le début de l’Évangile selon saint Matthieu : l’arbre généalogique de Jésus, fils de David, fils d’Abraham. Beaucoup de figures de l’arbre de Jessé y sont nommées, dont Jessé lui-même.",
+      "prayer": "Seigneur Jésus, tu as voulu faire partie d’une famille humaine : bénis ma famille et tous ceux qui nous ont précédés."
+    },
+    "joseph": {
+      "name": "Joseph",
+      "reference": "Matthieu 1,18-24",
+      "reflection": "Joseph, charpentier de la maison de David, est fiancé à Marie. En songe, un ange lui dit de ne pas avoir peur : l’enfant vient de l’Esprit Saint. Joseph se réveille, fait ce que l’ange lui a dit et prend Marie chez lui.",
+      "prayer": "Saint Joseph, apprenez-moi à écouter Dieu et à faire ce que Dieu demande."
+    },
+    "zechariah": {
+      "name": "Zacharie",
+      "reference": "Luc 1,11-17",
+      "reflection": "Le prêtre Zacharie offre l’encens dans le Temple quand un ange lui annonce que sa femme Élisabeth, malgré son âge, aura un fils. L’enfant, Jean, préparera le peuple pour le Seigneur.",
+      "prayer": "Seigneur, aide-moi à croire que rien n’est impossible pour toi."
+    },
+    "mary": {
+      "name": "Marie",
+      "reference": "Luc 1,26-38",
+      "reflection": "L’ange Gabriel salue Marie, pleine de grâce, et lui annonce qu’elle sera la mère du Fils du Très-Haut. Marie répond : qu’il me soit fait selon ta parole.",
+      "prayer": "Sainte Marie, aidez-moi à dire oui à Dieu, comme vous."
+    },
+    "elizabeth": {
+      "name": "Élisabeth",
+      "reference": "Luc 1,39-45",
+      "reflection": "Marie traverse en hâte la région des montagnes pour rendre visite à sa parente Élisabeth. À la salutation de Marie, l’enfant Jean tressaille dans le sein d’Élisabeth, qui, remplie de l’Esprit Saint, s’écrie : tu es bénie entre toutes les femmes.",
+      "prayer": "Seigneur, remplis-moi de joie quand je te rencontre dans les autres."
+    },
+    "magnificat": {
+      "name": "Le chant de Marie",
+      "reference": "Luc 1,46-55",
+      "reflection": "Marie loue Dieu pour les merveilles qu’il a faites : il élève les humbles et comble de biens les affamés. L’Église chante son cantique, le Magnificat, chaque jour à la prière du soir.",
+      "prayer": "Mon âme exalte le Seigneur."
+    },
+    "john-the-baptist": {
+      "name": "Jean le Baptiste",
+      "reference": "Luc 1,57-66",
+      "reflection": "Élisabeth met au monde un fils. Zacharie, qui ne pouvait plus parler depuis la visite de l’ange, écrit : son nom est Jean. Aussitôt il parle de nouveau et bénit Dieu. Jean baptisera dans le Jourdain et préparera le chemin de Jésus.",
+      "prayer": "Seigneur, aide-moi à te préparer le chemin dans ma vie."
+    },
+    "jesus": {
+      "name": "Jésus",
+      "reference": "Luc 1,76-79",
+      "reflection": "Zacharie chante l’astre d’en haut qui vient nous visiter, pour éclairer ceux qui sont dans les ténèbres et guider nos pas sur le chemin de la paix. La nuit de Noël, cette lumière naît à Bethléem : Jésus, la Lumière du monde.",
+      "prayer": "Viens, Seigneur Jésus, lumière du monde, et guide-nous sur le chemin de la paix."
+    }
+  }
+}

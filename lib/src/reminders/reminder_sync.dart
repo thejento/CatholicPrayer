@@ -4,6 +4,7 @@ import 'package:flutter/widgets.dart';
 import 'package:provider/provider.dart';
 
 import '../data/content_repository.dart';
+import '../domain/jesse_tree.dart';
 import '../domain/mysteries.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../ui/step_text.dart';
@@ -36,6 +37,13 @@ class _ReminderSyncState extends State<ReminderSync> {
           bodies: {
             for (final set in MysterySet.values)
               set: l10n.reminderBody(content.mysterySetTitle(set).of(lang)),
+          },
+          jesseLines: {
+            for (final figures in possibleJesseDays)
+              JesseDay.keyOf(figures): l10n.reminderJesse(
+                [for (final f in figures) content.jesseTree.figure(f).name.of(lang)]
+                    .reduce(l10n.jesseFigurePair),
+              ),
           },
         ),
       ),

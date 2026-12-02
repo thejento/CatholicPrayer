@@ -1,14 +1,21 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 
 import '../data/preferences_store.dart';
 import '../domain/clock.dart';
+import '../domain/jesse_tree.dart';
 import '../domain/mysteries.dart';
 import 'reminder_scheduler.dart';
 
 /// Localized texts of the reminder, provided by the UI layer.
 @immutable
 class ReminderTexts {
-  const ReminderTexts({required this.title, required this.channelName, required this.bodies});
+  const ReminderTexts({
+    required this.title,
+    required this.channelName,
+    required this.bodies,
+    this.jesseLines = const {},
+  });
 
   final String title;
   final String channelName;
@@ -16,16 +23,25 @@ class ReminderTexts {
   /// Notification body naming each set of mysteries.
   final Map<MysterySet, String> bodies;
 
+  /// In Advent, a line naming the day's figures of the Jesse Tree, by
+  /// [JesseDay.key] (I-04).
+  final Map<String, String> jesseLines;
+
   @override
   bool operator ==(Object other) =>
       other is ReminderTexts &&
       other.title == title &&
       other.channelName == channelName &&
-      MysterySet.values.every((s) => other.bodies[s] == bodies[s]);
+      MysterySet.values.every((s) => other.bodies[s] == bodies[s]) &&
+      mapEquals(other.jesseLines, jesseLines);
 
   @override
-  int get hashCode =>
-      Object.hash(title, channelName, Object.hashAll(MysterySet.values.map((s) => bodies[s])));
+  int get hashCode => Object.hash(
+    title,
+    channelName,
+    Object.hashAll(MysterySet.values.map((s) => bodies[s])),
+    Object.hashAllUnordered(jesseLines.entries.map((e) => Object.hash(e.key, e.value))),
+  );
 }
 
 /// What became of turning the reminder on or off.
@@ -126,7 +142,8 @@ class ReminderController extends ChangeNotifier {
     }
   }
 
-  /// One per day from the next [time], with that date's mysteries.
+  /// One per day from the next [time], with that date's mysteries and, in
+  /// Advent, its Jesse Tree figures.
   List<Reminder> _reminders(ReminderTexts texts) {
     final now = clock.now();
     DateTime day(int offset) =>
@@ -139,7 +156,10 @@ class ReminderController extends ChangeNotifier {
             id: 100 + i,
             at: at,
             title: texts.title,
-            body: texts.bodies[suggestedMysterySet(at)]!,
+            body: [
+              texts.bodies[suggestedMysterySet(at)]!,
+              ?texts.jesseLines[jesseTreeDay(at)?.key],
+            ].join(' '),
           ),
     ];
   }

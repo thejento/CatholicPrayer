@@ -1,0 +1,189 @@
+{
+  "language": "es",
+  "title": "El árbol de Jesé",
+  "summary": "Una devoción de Adviento: una figura cada día, desde la Creación hasta el nacimiento de Jesús.",
+  "sections": [
+    {
+      "heading": "De dónde viene el nombre",
+      "text": "El profeta Isaías prometió: «Saldrá un vástago del tronco de Jesé» (Isaías 11,1). Jesé era el padre del rey David, y Jesús nació de la familia de David. Desde la Edad Media, los artistas representaron esta promesa como un árbol que crece de Jesé, con los antepasados de Jesús en sus ramas. Son famosas las vidrieras de la catedral de Chartres y de la basílica de Saint-Denis, en Francia."
+    },
+    {
+      "heading": "Una costumbre de Adviento",
+      "text": "Muchas familias, escuelas y parroquias preparan un árbol de Jesé durante el Adviento. Cada día leen un pasaje de la Biblia y cuelgan un pequeño símbolo en una rama. Día tras día, la historia de la promesa de Dios crece en el árbol, desde la Creación hasta el nacimiento de Jesús."
+    },
+    {
+      "heading": "Cómo usarlo en la aplicación",
+      "text": "Desde el primer domingo de Adviento hasta el 24 de diciembre, la pantalla de inicio muestra la figura del día. Lee el pasaje, mira el símbolo y reza la breve oración: solo lleva unos minutos. Los niños pueden dibujar el símbolo y colgarlo de una rama en casa. Del 17 al 24 de diciembre, las lecturas son los Evangelios de las misas de esos días. Cuando el Adviento es corto, dos figuras comparten un día."
+    }
+  ],
+  "figures": {
+    "creation": {
+      "name": "La Creación",
+      "reference": "Génesis 1,1-5",
+      "reflection": "Antes que nada, Dios habla, y existe la luz. Aquí empieza la historia del árbol de Jesé: todo lo que existe viene de la palabra de Dios, y Dios ve que es bueno.",
+      "prayer": "Dios, creador de todas las cosas, abre mis ojos a la luz que me das cada día."
+    },
+    "adam-and-eve": {
+      "name": "Adán y Eva",
+      "reference": "Génesis 3,9-15",
+      "reflection": "El primer hombre y la primera mujer se apartan de Dios y se esconden. Pero Dios sale a buscarlos y promete que la descendencia de la mujer aplastará un día la cabeza de la serpiente. Los cristianos ven aquí el primer anuncio de un Salvador.",
+      "prayer": "Señor, cuando me escondo de ti, ven a buscarme y enséñame a confiar en tu promesa."
+    },
+    "noah": {
+      "name": "Noé",
+      "reference": "Génesis 9,8-13",
+      "reflection": "Después del diluvio, Dios hace una alianza con Noé y con todo ser vivo, y pone el arco iris en las nubes como señal. Dios no abandona el mundo.",
+      "prayer": "Dios fiel, cuando vea un arco iris, recuérdame que cumples tus promesas."
+    },
+    "abraham": {
+      "name": "Abraham",
+      "reference": "Génesis 15,1-6",
+      "reflection": "Dios le pide a Abram, un anciano sin hijos, que mire al cielo y cuente las estrellas: así de numerosa será su descendencia. Abram cree, y llega a ser el padre del pueblo del que nacerá Jesús.",
+      "prayer": "Dios de Abraham, dame una fe que confíe en ti aunque no vea el camino."
+    },
+    "isaac": {
+      "name": "Isaac",
+      "reference": "Génesis 22,9-14",
+      "reflection": "Abraham está dispuesto a ofrecer a Dios incluso a su hijo Isaac, el hijo de la promesa. Dios detiene su mano y le da un carnero en su lugar. La Iglesia ve en Isaac, que subió la leña al monte, una imagen de Jesús cargando la cruz.",
+      "prayer": "Señor, tú nos das lo que necesitamos; ayúdame a darte lo que más quiero."
+    },
+    "jacob": {
+      "name": "Jacob",
+      "reference": "Génesis 28,10-15",
+      "reflection": "Jacob, lejos de casa, duerme con una piedra por almohada. En sueños ve una escalera que une la tierra con el cielo, y oye a Dios prometerle que estará con él dondequiera que vaya.",
+      "prayer": "Dios de Jacob, acompáñame a dondequiera que vaya y llévame de vuelta a ti."
+    },
+    "joseph-of-egypt": {
+      "name": "José, hijo de Jacob",
+      "reference": "Génesis 45,3-8",
+      "reflection": "Por envidia, los hermanos de José lo vendieron como esclavo. Años después, como gobernador de Egipto, José los perdona y salva a su familia del hambre: Dios sacó un bien del daño que le hicieron.",
+      "prayer": "Señor, dame un corazón que perdone y la confianza de que puedes sacar un bien de cada herida."
+    },
+    "moses": {
+      "name": "Moisés",
+      "reference": "Éxodo 3,1-6",
+      "reflection": "Mientras cuida el rebaño, Moisés ve una zarza que arde sin consumirse. Dios lo llama por su nombre y lo envía a liberar a su pueblo de la esclavitud en Egipto. Más tarde, Dios da la Ley al pueblo por medio de él.",
+      "prayer": "Dios santo, tú me llamas por mi nombre; ayúdame a escucharte y a responder: aquí estoy."
+    },
+    "passover": {
+      "name": "El cordero pascual",
+      "reference": "Éxodo 12,21-27",
+      "reflection": "La noche en que salen de Egipto, cada familia de Israel comparte un cordero y marca su puerta con su sangre, y la muerte pasa de largo ante sus casas. Jesús, el Cordero de Dios, da su vida en la Pascua para liberarnos.",
+      "prayer": "Cordero de Dios, que quitas el pecado del mundo, ten piedad de nosotros."
+    },
+    "joshua": {
+      "name": "Josué",
+      "reference": "Josué 6,15-20",
+      "reflection": "Después de cuarenta años en el desierto, Josué guía al pueblo hacia la tierra prometida. En Jericó, los sacerdotes tocan las trompetas, el pueblo grita y las murallas caen: la victoria es de Dios.",
+      "prayer": "Señor, guíame hacia tus promesas y haz que me apoye en tu fuerza y no en la mía."
+    },
+    "ruth": {
+      "name": "Rut",
+      "reference": "Rut 4,13-17",
+      "reflection": "Rut, una extranjera de Moab, permanece fiel a su suegra Noemí y hace suyo el pueblo de Noemí. Se casa con Booz, y su hijo Obed es el abuelo del rey David: una extranjera entra en la familia de Jesús.",
+      "prayer": "Dios fiel, hazme leal con quienes me confías y abre mi puerta al forastero."
+    },
+    "samuel": {
+      "name": "Samuel",
+      "reference": "1 Samuel 3,1-10",
+      "reflection": "El joven Samuel sirve en la casa de Dios. Tres veces oye su nombre en la noche y corre hacia el sacerdote Elí, hasta que Elí comprende que es Dios quien llama. Samuel responde: habla, que tu siervo escucha.",
+      "prayer": "Habla, Señor, que tu siervo escucha."
+    },
+    "jesse": {
+      "name": "Jesé",
+      "reference": "Isaías 11,1-5",
+      "reflection": "Jesé de Belén es el padre del rey David. Isaías promete que un vástago brotará del tronco de Jesé: cuando la familia real de David parece cortada, Dios suscitará un nuevo rey, lleno del Espíritu. Este es el árbol que da su nombre al árbol de Jesé.",
+      "prayer": "Ven, Señor Jesús, vástago del tronco de Jesé, y llénanos de tu Espíritu."
+    },
+    "david": {
+      "name": "David",
+      "reference": "1 Samuel 16,6-13",
+      "reflection": "Samuel llega a casa de Jesé para ungir a un rey. Dios no elige a los hermanos mayores, sino al más pequeño, el pastor David, porque Dios mira el corazón. David cantará a Dios con su arpa, y Jesús será llamado Hijo de David.",
+      "prayer": "Señor, tú miras el corazón: haz que mi corazón te agrade."
+    },
+    "solomon": {
+      "name": "Salomón",
+      "reference": "1 Reyes 3,5-12",
+      "reflection": "Cuando Dios invita al joven rey Salomón a pedir lo que quiera, no pide riquezas ni una larga vida, sino un corazón sabio y prudente. Salomón construye el Templo de Jerusalén, la casa de Dios en medio de su pueblo.",
+      "prayer": "Dios de la sabiduría, dame un corazón que comprenda, para saber lo que es justo."
+    },
+    "elijah": {
+      "name": "Elías",
+      "reference": "1 Reyes 19,9-13",
+      "reflection": "El profeta Elías hizo bajar fuego sobre el altar para mostrar al pueblo quién es el Dios verdadero. Más tarde, agotado, espera a Dios en el monte. Dios no está en el viento, ni en el terremoto, ni en el fuego, sino en una brisa suave.",
+      "prayer": "Señor, calma mi corazón para que pueda oírte en el silencio."
+    },
+    "jonah": {
+      "name": "Jonás",
+      "reference": "Jonás 3,1-5",
+      "reflection": "Jonás huyó primero de la llamada de Dios y pasó tres días dentro de un gran pez. Enviado por segunda vez, predica en Nínive, y toda la ciudad se vuelve a Dios. Jesús habló de la señal de Jonás al anunciar su resurrección.",
+      "prayer": "Dios de misericordia, cuando huyo de ti, llámame otra vez y vuelve mi corazón hacia ti."
+    },
+    "isaiah": {
+      "name": "Isaías",
+      "reference": "Isaías 7,10-14",
+      "reflection": "El profeta Isaías da al rey una señal de parte de Dios: la virgen concebirá y dará a luz un hijo, y lo llamará Emanuel, que significa Dios con nosotros. San Mateo ve esta promesa cumplida en el nacimiento de Jesús.",
+      "prayer": "Ven, Emanuel, Dios con nosotros, y quédate con nosotros."
+    },
+    "jeremiah": {
+      "name": "Jeremías",
+      "reference": "Jeremías 33,14-16",
+      "reflection": "Jeremías vio una vez a un alfarero rehacer una vasija de barro y comprendió que Dios puede renovar a su pueblo. En tiempos oscuros para Jerusalén, anuncia días de esperanza: brotará para David un vástago justo. La Iglesia lee esta promesa al comienzo del Adviento.",
+      "prayer": "Señor, moldéame como el barro en tus manos y renueva mi corazón."
+    },
+    "daniel": {
+      "name": "Daniel",
+      "reference": "Daniel 7,13-14",
+      "reflection": "Daniel permanece fiel a Dios lejos de su tierra, incluso en el foso de los leones. En una visión ve venir sobre las nubes a uno como un hijo de hombre, que recibe un reino que no tendrá fin. Jesús se llama a sí mismo el Hijo del hombre.",
+      "prayer": "Señor, mantenme fiel a ti, y venga a nosotros tu reino."
+    },
+    "genealogy": {
+      "name": "La familia de Jesús",
+      "reference": "Mateo 1,1-6",
+      "reflection": "El 17 de diciembre la Iglesia lee el comienzo del Evangelio de san Mateo: el árbol genealógico de Jesús, hijo de David, hijo de Abraham. En él aparecen muchas figuras del árbol de Jesé, entre ellas Jesé.",
+      "prayer": "Señor Jesús, quisiste formar parte de una familia humana: bendice a mi familia y a todos los que vinieron antes de nosotros."
+    },
+    "joseph": {
+      "name": "José",
+      "reference": "Mateo 1,18-24",
+      "reflection": "José, carpintero de la casa de David, está comprometido con María. En sueños, un ángel le dice que no tenga miedo: el niño viene del Espíritu Santo. José despierta, hace lo que el ángel le dijo y recibe a María en su casa.",
+      "prayer": "San José, enséñame a escuchar a Dios y a hacer lo que Dios me pide."
+    },
+    "zechariah": {
+      "name": "Zacarías",
+      "reference": "Lucas 1,11-17",
+      "reflection": "El sacerdote Zacarías ofrece incienso en el Templo cuando un ángel le anuncia que su esposa Isabel, aunque anciana, tendrá un hijo. El niño, Juan, preparará al pueblo para el Señor.",
+      "prayer": "Señor, ayúdame a creer que para ti nada es imposible."
+    },
+    "mary": {
+      "name": "María",
+      "reference": "Lucas 1,26-38",
+      "reflection": "El ángel Gabriel saluda a María, llena de gracia, y le anuncia que será la madre del Hijo del Altísimo. María responde: hágase en mí según tu palabra.",
+      "prayer": "Santa María, ayúdame a decir sí a Dios, como tú."
+    },
+    "elizabeth": {
+      "name": "Isabel",
+      "reference": "Lucas 1,39-45",
+      "reflection": "María atraviesa deprisa la montaña para visitar a su pariente Isabel. Al oír el saludo de María, el niño Juan salta en el seno de Isabel, que, llena del Espíritu Santo, exclama: bendita tú entre las mujeres.",
+      "prayer": "Señor, lléname de alegría cuando te encuentro en los demás."
+    },
+    "magnificat": {
+      "name": "El canto de María",
+      "reference": "Lucas 1,46-55",
+      "reflection": "María alaba a Dios por las maravillas que ha hecho: enaltece a los humildes y colma de bienes a los hambrientos. La Iglesia canta su cántico, el Magníficat, cada día en la oración de la tarde.",
+      "prayer": "Proclama mi alma la grandeza del Señor."
+    },
+    "john-the-baptist": {
+      "name": "Juan el Bautista",
+      "reference": "Lucas 1,57-66",
+      "reflection": "Isabel da a luz un hijo. Zacarías, que no podía hablar desde la visita del ángel, escribe: su nombre es Juan. Enseguida vuelve a hablar y alaba a Dios. Juan bautizará en el Jordán y preparará el camino a Jesús.",
+      "prayer": "Señor, ayúdame a prepararte el camino en mi vida."
+    },
+    "jesus": {
+      "name": "Jesús",
+      "reference": "Lucas 1,76-79",
+      "reflection": "Zacarías canta al sol que nace de lo alto y viene a visitarnos, para iluminar a los que están en tinieblas y guiar nuestros pasos por el camino de la paz. En la noche de Navidad, esa luz nace en Belén: Jesús, la Luz del mundo.",
+      "prayer": "Ven, Señor Jesús, luz del mundo, y guíanos por el camino de la paz."
+    }
+  }
+}

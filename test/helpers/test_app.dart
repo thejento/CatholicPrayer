@@ -33,6 +33,7 @@ ContentRepository loadRealContent() => ContentRepository.fromJson(
   mysteries: {for (final l in contentLanguages) l: _read('assets/data/mysteries/$l.json')},
   notes: {for (final l in contentLanguages) l: _read(ContentRepository.notesPath(l))},
   learn: {for (final l in contentLanguages) l: _read(ContentRepository.learnPath(l))},
+  jesse: {for (final l in contentLanguages) l: _read(ContentRepository.jessePath(l))},
 );
 
 /// The real Bible passages.

@@ -45,7 +45,7 @@ layout breakpoints and input handling. There are no per-platform forks.
                 ┌──────────────┐
                 │    Home      │  Today: <weekday> → suggested mysteries
                 │ [Pray now]   │
-                │ [Learn]      │  (Prayer library)
+                │ [Learn]      │  (Prayer library; Jesse Tree card in Advent)
                 │ [⚙ Settings] │
                 └──┬───┬───┬───┘
         ┌──────────┘   │   └───────────┐
@@ -249,6 +249,8 @@ notify once it is closed).
   rather than weekly repeats whose text would go stale when Advent or Lent begins (r-12,
   ADR-038). Opening the app renews the 12 weeks; after 12 weeks without opening it, the
   reminders stop.
+* During Advent the notification also names the day's figure of the Jesse Tree (§3.24):
+  *"Today: the Joyful Mysteries. On the Jesse Tree: Noah."*
 * Texts follow the app language. Reminders are rescheduled at start-up and whenever the
   language, time or switch changes; Android restores them after a reboot or app update.
 * If they can't be scheduled (an unknown time zone falls back to one with the same UTC
@@ -276,7 +278,7 @@ and the translation's credit at the bottom, so the person can read it before med
 * The Assumption is not narrated in Scripture; like the Coronation it shows Revelation 12:1,
   the passage Tradition reads for it.
 * `tool/scripture/build.py` downloads the sources and writes `assets/data/scripture/<lang>.json`
-  (20 passages, 178 verses). The eBible archives are checked by SHA-256 and the Wikisource
+  (20 mystery passages and the 28 of the Jesse Tree, §3.24: 359 verses). The eBible archives are checked by SHA-256 and the Wikisource
   pages are read at fixed revisions, so a changed source stops the build (ADR-041). The Spanish spelling update (accents, j/g, modern names such as
   Jerusalén and Belén) is an explicit list in `tool/scripture/modern_es.py`; the wording is unchanged.
 * On TV the D-pad moves from verse to verse, scrolling as it goes.
@@ -598,6 +600,51 @@ The app's goal is to teach, so it explains the different ways of praying on the 
 * Texts are the app's own writing, in `assets/data/learn/<lang>.json`, keeping to established
   facts and naming legends as legends (as for the prayer notes). Not read aloud.
 
+### 3.24 The Jesse Tree (I-04), see ADR-044
+
+An Advent devotion that many families keep: each day, one figure of the story that leads to
+Jesus, with a Bible reading, a symbol to hang on a branch and a short prayer. The name comes
+from Isaiah 11:1, "a shoot from the root of Jesse", the father of King David.
+
+* **When:** from the First Sunday of Advent to 24 December, one day each (22 to 28 days).
+  From **17 to 24 December** the days are fixed and follow the Gospels of the weekday Masses:
+  the genealogy of Jesus, Joseph, Zechariah, Mary, Elizabeth, the Magnificat, John the Baptist
+  and Jesus (Luke 1:76-79, the "dawn from on high"). Before that come 20 figures of the Old
+  Testament, from Creation to Daniel, for the 14 to 20 days left. When Advent is short, pairs
+  that tell one story share a day, in this order: Moses and the Passover lamb, Abraham and
+  Isaac, Creation and Adam and Eve, Jeremiah and Daniel, Elijah and Jonah, Jacob and Joseph.
+  In 2026 (Advent from 29 November) the first two pairs share a day.
+* **Home** (during Advent only): a card *Today on the Jesse Tree* with the day's symbol,
+  *Day 4 · Abraham and Isaac*. It opens the first figure of the day.
+* **A figure** (`#/jesse-tree/noah`): its symbol in a large medallion, its name, the day and
+  date (in Advent), a few sentences on who it is and how it points to Jesus, the reading with
+  verse numbers and its translation's credit, and a one-line prayer. *Previous* and *Next* walk
+  the tree; during Advent *Next* stops at today's figure, so the tree fills up day by day.
+  *The whole tree* opens the tree.
+* **The tree** (`#/jesse-tree`; also *Learn → Through the Church year*): a trunk with a
+  medallion per figure. In Advent each row shows its day and date, today's row is highlighted
+  and scrolled into view, and the days to come show an empty medallion and their date only;
+  screen readers hear "Day 5 · December 3, still to come". Outside Advent every figure is open,
+  without dates. Below the tree: where the name comes from, the custom, and how to use it.
+* **Symbols** are simple line drawings made for the app (no copyrighted Jesse Tree set):
+  the sun, the fruit, the ark, the stars, the wood, the ladder, the coat, the tablets, the
+  marked door, the trumpet, the sheaf, the lamp, the stump with its shoot, the harp, the
+  Temple, the fire on the altar, the fish, the scroll, the potter's jar, the lion, the family
+  tree, the carpenter's square, the censer, the lily, the house in the hills, the song, the
+  shell and the star. They are SVG path data in `ui/widgets/jesse_symbol.dart`, drawn in the
+  theme's colours, so they suit both themes and every size, and work offline.
+* **Readings** come from the app's Bibles (§3.9), except the Spanish Old Testament: the Torres
+  Amat's Old Testament isn't transcribed online, so those 20 readings use the public-domain
+  *Santa Biblia libre para el mundo* (eBible.org), credited under each reading and on the
+  licence page. In the Old Testament, the néo-Crampon writes "Yahweh" and the Biblia libre
+  "Yahvé"; as the Church asks for prayer (2008), and as the Douay-Rheims does, the build
+  renders them "le Seigneur" / "el Señor" (with *Seigneur Dieu* for *Seigneur Yahweh*, and
+  without the article when God is addressed).
+* **Texts** (`assets/data/jesse_tree/<lang>.json`): the introduction, and for each figure its
+  name, reference, a short reflection and a prayer, the app's own writing (C-02 review).
+* **Reminder:** during Advent the daily reminder (§3.8) adds the day's figures.
+* Not read aloud (like the Learn pages).
+
 ## 4. The Rosary model
 
 ### 4.1 Sequence (80 steps)
@@ -838,7 +885,7 @@ Regenerate with `flutter test tool/render_icons_test.dart` (ADR-017).
     a missing character never reaches Google;
   * `web/index.html` sets a Content Security Policy (only this site; `wasm-unsafe-eval` for
     CanvasKit; inline styles; `blob:` for audio and images) and `no-referrer`;
-  * CI builds the site and loads 11 screens in headless Chrome in each language
+  * CI builds the site and loads 13 screens in headless Chrome in each language
     (`tool/web/check_requests.mjs`). It fails on any request outside the site, any CSP
     violation and any fallback-font request.
 * On Android the themes keep the system fonts (`serif` for classic, `sans-serif` for

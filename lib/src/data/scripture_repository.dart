@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+import '../domain/jesse_tree.dart';
 import '../domain/mysteries.dart';
 import 'content_repository.dart';
 
@@ -14,7 +15,8 @@ class Verse {
   final String text;
 }
 
-/// The Bible passage of one mystery in one language (DESIGN §3.9).
+/// The Bible passage of one mystery or Jesse Tree figure in one language
+/// (DESIGN §3.9, §3.24).
 @immutable
 class Passage {
   const Passage({required this.chapter, required this.verses, required this.source});
@@ -26,12 +28,12 @@ class Passage {
   final String source;
 }
 
-/// The Bible passage of each mystery, bundled in `assets/data/scripture`
-/// (built by `tool/scripture/build.py`, ADR-024).
+/// The Bible passages of the mysteries and of the Jesse Tree, bundled in
+/// `assets/data/scripture` (built by `tool/scripture/build.py`, ADR-024).
 class ScriptureRepository {
   ScriptureRepository._(this._passages);
 
-  /// `{lang: {"joyful_1": Passage}}`.
+  /// `{lang: {"joyful_1": Passage, "jesse_noah": Passage}}`.
   final Map<String, Map<String, Passage>> _passages;
 
   static String path(String lang) => 'assets/data/scripture/$lang.json';
@@ -53,15 +55,18 @@ class ScriptureRepository {
                 for (final v in value['verses'] as List)
                   Verse((v as Map<String, dynamic>)['v'] as int, v['t'] as String),
               ],
-              source: '${json['source']} · ${json['license']}',
+              // A passage from another translation names its own (ADR-044).
+              source: value['source'] as String? ?? '${json['source']} · ${json['license']}',
             ),
         },
     });
   }
 
   /// The passage of [decade] (1-5) of [set], in [lang] or else English.
-  Passage? passage(MysterySet set, int decade, String lang) {
-    final key = '${set.name}_$decade';
-    return _passages[lang]?[key] ?? _passages['en']?[key];
-  }
+  Passage? passage(MysterySet set, int decade, String lang) => _find('${set.name}_$decade', lang);
+
+  /// The passage of the Jesse Tree [figure], in [lang] or else English.
+  Passage? jessePassage(JesseFigure figure, String lang) => _find('jesse_${figure.slug}', lang);
+
+  Passage? _find(String key, String lang) => _passages[lang]?[key] ?? _passages['en']?[key];
 }

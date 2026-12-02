@@ -66,6 +66,28 @@ void main() {
           matchesGoldenFile('goldens/mysteries_only_${theme.name}_$name.png'),
         );
       });
+
+      // 2 December 2026: Abraham and Isaac share the fourth day (I-04).
+      testWidgets('jesse tree · ${theme.name} · $name', (tester) async {
+        final app = TestApp(isTelevision: tv, now: DateTime(2026, 12, 2, 9));
+        await app.themeManager.setMode(theme);
+        await pumpApp(tester, app, size: size);
+        await tester.tap(find.byKey(const Key('jesse-today')));
+        await tester.pumpAndSettle();
+        await expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('goldens/jesse_figure_${theme.name}_$name.png'),
+        );
+        final wholeTree = find.byKey(const Key('jesse-whole-tree'));
+        await tester.scrollUntilVisible(wholeTree, 200, scrollable: find.byType(Scrollable).last);
+        await tester.pumpAndSettle();
+        await tester.tap(wholeTree);
+        await tester.pumpAndSettle();
+        await expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('goldens/jesse_tree_${theme.name}_$name.png'),
+        );
+      });
     }
   }
 }

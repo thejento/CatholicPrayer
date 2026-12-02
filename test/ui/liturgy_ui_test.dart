@@ -84,7 +84,7 @@ void main() {
     await pumpHome(tester, app);
     await app.reminder.setEnabled(true);
     final sunday = app.reminders.scheduled.firstWhere((r) => r.at.weekday == DateTime.sunday);
-    expect(sunday.body, 'Today: the Joyful Mysteries.');
+    expect(sunday.body, 'Today: the Joyful Mysteries. On the Jesse Tree: Joshua.');
   });
 
   testWidgets('Home shows the saint of the day and its rank', (tester) async {

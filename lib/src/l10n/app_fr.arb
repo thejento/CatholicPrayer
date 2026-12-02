@@ -213,5 +213,18 @@
   "voiceFailed": "Impossible de lire la voix. Vous pouvez continuer avec Suivant.",
   "reminderFailed": "Impossible de programmer le rappel. Veuillez réessayer plus tard.",
   "startupFailedTitle": "L'application n'a pas pu démarrer",
-  "startupFailedMessage": "Veuillez la fermer et la rouvrir. Si le problème persiste, réinstallez l'application ou signalez-le à cette adresse :"
+  "startupFailedMessage": "Veuillez la fermer et la rouvrir. Si le problème persiste, réinstallez l'application ou signalez-le à cette adresse :",
+  "jesseTreeToday": "Aujourd'hui sur l'arbre de Jessé",
+  "jesseDay": "Jour {number}",
+  "jesseDayOf": "Jour {number} sur {total}",
+  "jesseNotYet": "pas encore",
+  "jesseFigurePair": "{first} et {second}",
+  "jesseReading": "Lecture",
+  "jessePrayer": "Prière",
+  "jessePrevious": "Précédent",
+  "jesseNext": "Suivant",
+  "jesseWholeTree": "Tout l'arbre",
+  "jesseAbout": "À propos de l'arbre de Jessé",
+  "learnGroupSeasons": "Au fil de l'année liturgique",
+  "reminderJesse": "Sur l'arbre de Jessé : {figures}."
 }

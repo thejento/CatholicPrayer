@@ -96,6 +96,23 @@ class LearnScreen extends StatelessWidget {
                       onTap: () => context.push(Routes.learnTopic(topic)),
                     ),
               ],
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 24, 16, 8),
+                child: Semantics(
+                  header: true,
+                  child: Text(
+                    l10n.learnGroupSeasons,
+                    style: theme.textTheme.titleSmall?.copyWith(color: theme.colorScheme.primary),
+                  ),
+                ),
+              ),
+              ListTile(
+                key: const Key('topic-jesse-tree'),
+                title: Text(content.jesseTree.title.of(lang)),
+                subtitle: Text(content.jesseTree.summary.of(lang)),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => context.push(Routes.jesseTree),
+              ),
             ],
           ),
         ),
