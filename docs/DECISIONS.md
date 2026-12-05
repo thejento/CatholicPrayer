@@ -248,7 +248,8 @@ Template:
   Seven weekly notifications (weekday + time) so each names that day's mysteries. Android
   phones only. Behind a `ReminderScheduler` interface so logic is unit-tested with a fake.
 - Consequences: Two permissions (`POST_NOTIFICATIONS`, `RECEIVE_BOOT_COMPLETED`); core-library
-  desugaring enabled in Gradle. Delivery can drift by a few minutes.
+  desugaring enabled in Gradle. Delivery can drift by a few minutes. Since version 23 the
+  plugin needs `compileSdk` 37, so the app compiles against at least 37 (2026-12-05).
 
 ## ADR-024: Catholic, freely licensed Bible translations for the mystery passages
 - Date: 2026-10-17 · Status: Accepted

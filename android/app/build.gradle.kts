@@ -17,7 +17,9 @@ val keystoreProperties = Properties().apply {
 
 android {
     namespace = "com.catholicrosarycompanion.crc"
-    compileSdk = flutter.compileSdkVersion
+    // flutter_local_notifications 23 compiles against Android 37; Flutter 3.47 defaults to 36.
+    // Only the build changes: minSdk and targetSdk (who can install, runtime behavior) don't.
+    compileSdk = maxOf(flutter.compileSdkVersion, 37)
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
