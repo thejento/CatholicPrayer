@@ -94,3 +94,4 @@ Design: [docs/DESIGN.md](docs/DESIGN.md) · Decisions: [docs/DECISIONS.md](docs/
 - [x] Scanner dependency: wcmatch 12.0.3 (GHSA-53pm-wgxf-c6qf, published 2026-11-20) via overrides.txt (ADR-042); unblocks the OSV check
 - [x] I-04 The Jesse Tree in Advent: a figure a day with its reading, symbol and prayer; 17-24 December follow the weekday Gospels; in the daily reminder (ADR-044)
 - [x] Voice-tool dependency: filelock 4.3.0 (GHSA-22wc-j8c9-7gxg and 29 others) in kyutai.txt, alone so the voices don't change (ADR-042); unblocks the OSV check
+- [x] flutter_local_notifications 23 (Dependabot #102): the app compiles against Android 37; minSdk and targetSdk unchanged (ADR-023)
