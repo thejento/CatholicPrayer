@@ -93,3 +93,4 @@ Design: [docs/DESIGN.md](docs/DESIGN.md) · Decisions: [docs/DECISIONS.md](docs/
 - [x] Scanner dependency: OpenTelemetry 1.45.2 (GHSA-mf5v-w3w3-f6cg, published 2026-11-13) via overrides.txt (ADR-042); unblocks the OSV check
 - [x] Scanner dependency: wcmatch 12.0.3 (GHSA-53pm-wgxf-c6qf, published 2026-11-20) via overrides.txt (ADR-042); unblocks the OSV check
 - [x] I-04 The Jesse Tree in Advent: a figure a day with its reading, symbol and prayer; 17-24 December follow the weekday Gospels; in the daily reminder (ADR-044)
+- [x] Voice-tool dependency: filelock 4.3.0 (GHSA-22wc-j8c9-7gxg and 29 others) in kyutai.txt, alone so the voices don't change (ADR-042); unblocks the OSV check
