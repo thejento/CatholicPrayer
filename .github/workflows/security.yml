@@ -55,6 +55,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GITLEAKS_ENABLE_COMMENTS: false
+          # Pinned: unset, the action installs 8.24.3, which ignores the [[allowlists]]
+          # of .gitleaks.toml and so failed every weekly full-history scan.
+          GITLEAKS_VERSION: 8.30.1
 
   sast:
     name: Static analysis (zizmor · Semgrep · Ruff · mobsfscan)
