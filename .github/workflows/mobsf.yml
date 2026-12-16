@@ -23,6 +23,13 @@ jobs:
       mobsf:
         image: opensecurity/mobile-security-framework-mobsf:v4.5.3@sha256:d4e9ca0866e0e899a5bd42c8f4f7c1aee8040401b4ee3a6863cbcadfdeeef26d
         ports: ['8000:8000']
+        # The image's own health check calls host.docker.internal, which doesn't
+        # resolve on Linux runners, so the container never became healthy. Check
+        # MobSF inside the container instead (start-up takes a minute or two).
+        options: >-
+          --health-cmd "curl --fail http://127.0.0.1:8000/ || exit 1"
+          --health-interval 10s --health-timeout 5s --health-retries 30
+          --health-start-period 60s
         env:
           # Only reachable from this job's runner; not a secret.
           MOBSF_API_KEY: ci-local-key

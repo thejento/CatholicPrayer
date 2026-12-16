@@ -95,3 +95,4 @@ Design: [docs/DESIGN.md](docs/DESIGN.md) · Decisions: [docs/DECISIONS.md](docs/
 - [x] I-04 The Jesse Tree in Advent: a figure a day with its reading, symbol and prayer; 17-24 December follow the weekday Gospels; in the daily reminder (ADR-044)
 - [x] Voice-tool dependency: filelock 4.3.0 (GHSA-22wc-j8c9-7gxg and 29 others) in kyutai.txt, alone so the voices don't change (ADR-042); unblocks the OSV check
 - [x] flutter_local_notifications 23 (Dependabot #102): the app compiles against Android 37; minSdk and targetSdk unchanged (ADR-023)
+- [x] Weekly scans fixed: gitleaks pinned to 8.30.1 (8.24.3 ignored the allowlist), MobSF's health check run inside its container (ADR-042)
