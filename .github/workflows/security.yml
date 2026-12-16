@@ -115,25 +115,25 @@ jobs:
 
       - name: Upload zizmor results
         if: always() && env.UPLOAD == 'true' && hashFiles('zizmor.sarif') != ''
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           sarif_file: zizmor.sarif
           category: zizmor
       - name: Upload Semgrep results
         if: always() && env.UPLOAD == 'true' && hashFiles('semgrep.sarif') != ''
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           sarif_file: semgrep.sarif
           category: semgrep-dart
       - name: Upload Ruff results
         if: always() && env.UPLOAD == 'true' && hashFiles('ruff.sarif') != ''
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           sarif_file: ruff.sarif
           category: ruff
       - name: Upload mobsfscan results
         if: always() && env.UPLOAD == 'true' && hashFiles('mobsfscan.sarif') != ''
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           sarif_file: mobsfscan.sarif
           category: mobsfscan
@@ -164,6 +164,6 @@ jobs:
         run: |
           flutter pub get
           flutter build apk --config-only
-      - uses: gradle/actions/dependency-submission@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      - uses: gradle/actions/dependency-submission@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
         with:
           build-root-directory: android
