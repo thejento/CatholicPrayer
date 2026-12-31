@@ -179,35 +179,41 @@ class _RosaryScreenState extends State<RosaryScreen> {
         // TV remotes and keyboards: the play/pause key toggles the voice.
         const SingleActivator(LogicalKeyboardKey.mediaPlayPause): _toggleVoice,
       },
+      // Holds the shortcuts when nothing else has focus (after a tap on the
+      // text); never a stop for the D-pad, which would get stuck on it (T-05).
       child: Focus(
+        skipTraversal: true,
         child: ListenableBuilder(
           listenable: Listenable.merge([_session, _voice]),
           builder: (context, _) => Scaffold(
-            appBar: AppBar(
-              title: Text(switch (widget.mysterySet) {
-                final set? =>
-                  context
-                      .read<ContentRepository>()
-                      .mysterySetTitle(set)
-                      .of(contentLanguage(context)),
-                null => l10n.divineMercyChaplet,
-              }),
-              actions: [
-                if (_voice!.available)
-                  IconButton(
-                    key: const Key('voice-toggle'),
-                    isSelected: _voice!.enabled,
-                    icon: const Icon(Icons.volume_off_outlined),
-                    selectedIcon: const Icon(Icons.volume_up),
-                    tooltip: _voice!.enabled ? l10n.stopReadingAloud : l10n.readAloud,
-                    onPressed: _toggleVoice,
+            // In the app bar, left/right move between its buttons (back, voice).
+            appBar: _AppBarArrows(
+              child: AppBar(
+                title: Text(switch (widget.mysterySet) {
+                  final set? =>
+                    context
+                        .read<ContentRepository>()
+                        .mysterySetTitle(set)
+                        .of(contentLanguage(context)),
+                  null => l10n.divineMercyChaplet,
+                }),
+                actions: [
+                  if (_voice!.available)
+                    IconButton(
+                      key: const Key('voice-toggle'),
+                      isSelected: _voice!.enabled,
+                      icon: const Icon(Icons.volume_off_outlined),
+                      selectedIcon: const Icon(Icons.volume_up),
+                      tooltip: _voice!.enabled ? l10n.stopReadingAloud : l10n.readAloud,
+                      onPressed: _toggleVoice,
+                    ),
+                ],
+                bottom: PreferredSize(
+                  preferredSize: const Size.fromHeight(4),
+                  child: LinearProgressIndicator(
+                    value: _session.progress,
+                    semanticsLabel: l10n.rosaryProgress,
                   ),
-              ],
-              bottom: PreferredSize(
-                preferredSize: const Size.fromHeight(4),
-                child: LinearProgressIndicator(
-                  value: _session.progress,
-                  semanticsLabel: l10n.rosaryProgress,
                 ),
               ),
             ),
@@ -227,6 +233,30 @@ class _RosaryScreenState extends State<RosaryScreen> {
       ),
     );
   }
+}
+
+/// Gives the app bar's buttons back their left/right arrows, which the rest
+/// of the screen uses for Previous and Next.
+class _AppBarArrows extends StatelessWidget implements PreferredSizeWidget {
+  const _AppBarArrows({required this.child});
+
+  final AppBar child;
+
+  @override
+  Size get preferredSize => child.preferredSize;
+
+  @override
+  Widget build(BuildContext context) => Shortcuts(
+    shortcuts: const {
+      SingleActivator(LogicalKeyboardKey.arrowLeft): DirectionalFocusIntent(
+        TraversalDirection.left,
+      ),
+      SingleActivator(LogicalKeyboardKey.arrowRight): DirectionalFocusIntent(
+        TraversalDirection.right,
+      ),
+    },
+    child: child,
+  );
 }
 
 class _StepLayout extends StatelessWidget {

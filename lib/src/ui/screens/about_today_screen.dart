@@ -9,6 +9,7 @@ import '../../l10n/generated/app_localizations.dart';
 import '../../providers/settings_controller.dart';
 import '../liturgy_text.dart';
 import '../step_text.dart';
+import '../tv_navigation.dart';
 
 /// Explains the day: its season and colour, why these mysteries are suggested,
 /// and what each set of mysteries is about (DESIGN §3.10).
@@ -37,9 +38,13 @@ class AboutTodayScreen extends StatelessWidget {
         ),
       ),
     );
-    Widget para(String text, {Key? key}) => Padding(
+    // On TV the D-pad moves from paragraph to paragraph, scrolling as it goes.
+    Widget para(String text, {Key? key, bool first = false}) => Padding(
       padding: const EdgeInsets.only(bottom: 8),
-      child: Text(text, key: key, style: theme.textTheme.bodyLarge),
+      child: TvReadable(
+        autofocus: first,
+        child: Text(text, key: key, style: theme.textTheme.bodyLarge),
+      ),
     );
 
     // "Monday and Saturday: Joyful Mysteries", from the weekday rule itself.
@@ -69,7 +74,7 @@ class AboutTodayScreen extends StatelessWidget {
                 style: theme.textTheme.titleMedium,
               ),
               const SizedBox(height: 8),
-              para(seasonAbout(l10n, day.season), key: const Key('about-season')),
+              para(seasonAbout(l10n, day.season), key: const Key('about-season'), first: true),
               section(l10n.aboutColorSection),
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,

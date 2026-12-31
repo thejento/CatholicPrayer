@@ -11,6 +11,7 @@ import '../../domain/jesse_tree.dart';
 import '../../l10n/generated/app_localizations.dart';
 import '../../routes.dart';
 import '../step_text.dart';
+import '../tv_navigation.dart';
 import '../widgets/jesse_symbol.dart';
 
 /// The names of the figures of [day]: "Noah", or "Moses and The Passover lamb"
@@ -77,7 +78,8 @@ class _JesseTreeScreenState extends State<JesseTreeScreen> {
         highlighted: isToday,
         semanticLabel: [?when, future ? l10n.jesseNotYet : name].join(', '),
         onTap: future ? null : () => context.push(Routes.jesseFigure(figure)),
-        autofocus: isToday && figure == day.figures.first,
+        // Today's figure, or the first one outside Advent (TV remotes).
+        autofocus: isToday ? figure == day.figures.first : day == null && figure.index == 0,
       );
     }
 
@@ -121,24 +123,27 @@ class _JesseTreeScreenState extends State<JesseTreeScreen> {
               for (final section in tree.sections)
                 Padding(
                   padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Semantics(
-                        header: true,
-                        child: Text(
-                          section.heading.of(lang),
-                          style: theme.textTheme.titleMedium?.copyWith(
-                            color: theme.colorScheme.primary,
+                  // On TV the D-pad reads on past the last figure (T-05).
+                  child: TvReadable(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Semantics(
+                          header: true,
+                          child: Text(
+                            section.heading.of(lang),
+                            style: theme.textTheme.titleMedium?.copyWith(
+                              color: theme.colorScheme.primary,
+                            ),
                           ),
                         ),
-                      ),
-                      const SizedBox(height: 6),
-                      Text(
-                        section.text.of(lang),
-                        style: theme.textTheme.bodyLarge?.copyWith(height: 1.5),
-                      ),
-                    ],
+                        const SizedBox(height: 6),
+                        Text(
+                          section.text.of(lang),
+                          style: theme.textTheme.bodyLarge?.copyWith(height: 1.5),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
             ],

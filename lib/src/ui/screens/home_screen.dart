@@ -146,6 +146,8 @@ class HomeScreen extends StatelessWidget {
                     color: theme.colorScheme.secondaryContainer,
                     child: ListTile(
                       key: const Key('continue-rosary'),
+                      // A remote's Select continues; Pray the Rosary is just below.
+                      autofocus: true,
                       leading: const Icon(Icons.history),
                       title: Text(l10n.continueRosary),
                       subtitle: Text(
