@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 /// What a TV remote's D-pad can reach on the current screen (T-05).
 class DpadReport {
-  DpadReport(this.start, this.reached, this.unreached, this.lost, this.traps);
+  DpadReport(this.start, this.reached, this.unreached, this.lost, this.traps, this.hidden);
 
   /// The control that has focus when the screen opens, or null.
   final String? start;
@@ -22,9 +22,13 @@ class DpadReport {
   /// once there, part of the screen is out of reach ("control ↛ missing").
   final Map<String, Set<String>> traps;
 
+  /// Controls that got focus while off screen ("from → direction → control"):
+  /// the ring is there but can't be seen.
+  final Set<String> hidden;
+
   @override
   String toString() =>
-      'start: $start\nreached: $reached\nunreached: $unreached\nlost: $lost\ntraps: $traps';
+      'start: $start\nreached: $reached\nunreached: $unreached\nlost: $lost\ntraps: $traps\nhidden: $hidden';
 }
 
 /// Prints every move, to debug a screen.
@@ -90,6 +94,8 @@ Future<DpadReport> exploreWithDpad(WidgetTester tester) async {
   final lost = <String>{};
   final queue = <String>[?start];
   final edges = <String, Set<String>>{};
+  final hidden = <String>{};
+  final screen = Offset.zero & tester.view.physicalSize / tester.view.devicePixelRatio;
   if (start == null && controls.isNotEmpty) {
     // Nothing focused: a remote's first press goes to the first control.
     queue.add(describe(controls.first));
@@ -105,7 +111,9 @@ Future<DpadReport> exploreWithDpad(WidgetTester tester) async {
         break;
       }
       node.requestFocus();
-      await tester.pump();
+      // On screen, as it would be when reached with the remote.
+      await Scrollable.ensureVisible(node.context!);
+      await tester.pumpAndSettle();
       // Forget the last moves: going back the way focus came uses them.
       FocusTraversalGroup.maybeOf(node.context!)?.invalidateScopeData(node.nearestScope!);
       // Pressed again while the page scrolls towards the next control.
@@ -132,6 +140,10 @@ Future<DpadReport> exploreWithDpad(WidgetTester tester) async {
         continue;
       }
       final reached = describe(now);
+      final visible = screen.intersect(now.rect);
+      if (visible.height < now.rect.height / 2 || visible.width < now.rect.width / 2) {
+        hidden.add('$name → ${arrow.keyLabel} → $reached');
+      }
       (edges[name] ??= {}).add(reached);
       if (debugDpad) debugPrint('  $name --${arrow.keyLabel}--> $reached');
       if (seen.add(reached)) queue.add(reached);
@@ -150,5 +162,5 @@ Future<DpadReport> exploreWithDpad(WidgetTester tester) async {
     final missing = seen.difference(out);
     if (missing.isNotEmpty) traps[from] = missing;
   }
-  return DpadReport(start, seen, all.difference(seen), lost, traps);
+  return DpadReport(start, seen, all.difference(seen), lost, traps, hidden);
 }

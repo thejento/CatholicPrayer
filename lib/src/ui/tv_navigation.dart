@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -25,7 +27,13 @@ class TvNavigation extends StatelessWidget {
       data: tvTheme(Theme.of(context)),
       child: Shortcuts(
         shortcuts: tvVerticalArrows,
-        child: Actions(actions: {TvMoveIntent: _TvMoveAction()}, child: child),
+        child: Actions(
+          actions: {
+            TvMoveIntent: _TvMoveAction(),
+            DirectionalFocusIntent: _RevealingDirectionalAction(),
+          },
+          child: child,
+        ),
       ),
     ),
   );
@@ -37,6 +45,25 @@ const tvVerticalArrows = <ShortcutActivator, Intent>{
   SingleActivator(LogicalKeyboardKey.arrowUp): TvMoveIntent(forward: false),
   SingleActivator(LogicalKeyboardKey.arrowDown): TvMoveIntent(forward: true),
 };
+
+/// A screen laid out in tiles that all fit (TV Home, the picker): there,
+/// up/down move to the tile above or below, as left/right move across.
+class TvGrid extends StatelessWidget {
+  const TvGrid({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Shortcuts(
+    shortcuts: const {
+      SingleActivator(LogicalKeyboardKey.arrowUp): DirectionalFocusIntent(TraversalDirection.up),
+      SingleActivator(LogicalKeyboardKey.arrowDown): DirectionalFocusIntent(
+        TraversalDirection.down,
+      ),
+    },
+    child: child,
+  );
+}
 
 /// Moves focus to the next or previous control in reading order.
 class TvMoveIntent extends Intent {
@@ -60,8 +87,44 @@ class _TvMoveAction extends Action<TvMoveIntent> {
     final scope = node is FocusScopeNode ? node : node.nearestScope;
     scope?.traversalEdgeBehavior = TraversalEdgeBehavior.stop;
     intent.forward ? node.nextFocus() : node.previousFocus();
+    _reveal(node);
   }
 }
+
+/// Left/right as usual, then bring the control on screen like up/down.
+class _RevealingDirectionalAction extends DirectionalFocusAction {
+  @override
+  void invoke(DirectionalFocusIntent intent) {
+    final node = primaryFocus;
+    super.invoke(intent);
+    if (node != null) _reveal(node);
+  }
+}
+
+/// Once focus has moved away from [from] (it moves in a microtask), scrolls
+/// the newly focused control on screen: moving focus doesn't always scroll by
+/// itself, and a ring below the fold shows nothing.
+void _reveal(FocusNode from) => scheduleMicrotask(() {
+  final focused = primaryFocus;
+  final context = focused?.context;
+  if (context == null || focused == from) return;
+  final viewport = Scrollable.maybeOf(context)?.context.findRenderObject();
+  if (viewport is! RenderBox || !viewport.hasSize) return;
+  final top = viewport.localToGlobal(Offset.zero).dy;
+  // Up from the bar below a list (the picker's Start) lands below it.
+  final below = focused!.rect.bottom > top + viewport.size.height;
+  final above = focused.rect.top < top;
+  if (!below && !above) return;
+  unawaited(
+    Scrollable.ensureVisible(
+      context,
+      duration: const Duration(milliseconds: 150),
+      alignmentPolicy: below
+          ? ScrollPositionAlignmentPolicy.keepVisibleAtEnd
+          : ScrollPositionAlignmentPolicy.keepVisibleAtStart,
+    ),
+  );
+});
 
 /// [theme] with a focus ring that reads at ten feet: a thick border in the
 /// text colour and a stronger tint behind lists and tiles.

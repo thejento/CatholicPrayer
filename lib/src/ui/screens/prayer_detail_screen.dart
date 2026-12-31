@@ -30,7 +30,7 @@ class PrayerDetailScreen extends StatelessWidget {
                 if (tv)
                   // On TV the D-pad moves from paragraph to paragraph, so a long
                   // prayer (the Litany) scrolls as it goes (T-05).
-                  for (final (i, part) in prayer.textFor(lang).split('\n\n').indexed)
+                  for (final (i, part) in tvBlocks(prayer.textFor(lang)).indexed)
                     Padding(
                       padding: const EdgeInsets.only(bottom: 12),
                       child: TvReadable(
@@ -47,4 +47,17 @@ class PrayerDetailScreen extends StatelessWidget {
       ),
     );
   }
+}
+
+/// The prayer's paragraphs, with long ones (the Litany's invocations) cut
+/// every [lines] lines, so each block fits on a TV screen.
+List<String> tvBlocks(String text, {int lines = 6}) {
+  final blocks = <String>[];
+  for (final paragraph in text.split('\n\n')) {
+    final rows = paragraph.split('\n');
+    for (var i = 0; i < rows.length; i += lines) {
+      blocks.add(rows.sublist(i, (i + lines).clamp(0, rows.length)).join('\n'));
+    }
+  }
+  return blocks;
 }

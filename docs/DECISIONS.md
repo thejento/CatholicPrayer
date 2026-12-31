@@ -617,7 +617,7 @@ Template:
   be reviewed. The figures' texts and the Spanish and French choices belong in the
   native-speaker review (C-02).
 
-## ADR-045: On TV, up/down follow reading order; every control has a visible focus ring
+## ADR-045: On TV, up/down follow reading order, focus is always visible, Home and the picker are tiled
 - Date: 2026-12-31 · Status: Accepted
 - Context: The owner tried the app on a Google TV Streamer (T-05) and got stuck. In the mystery
   picker the radio group kept up/down to cycle through the four sets, so Start was out of reach.
@@ -637,7 +637,12 @@ Template:
   leave focus on a control scrolled off screen. Screens are checked by a test that walks them
   with the four arrows (`test/helpers/dpad.dart`): every control reachable, and from every
   control back to all the others.
-- Consequences: Phones and the web keep their behaviour (radio group arrows, no ring). On TV
-  the picker has one radio group per card, so each set is a stop; screen readers on TV hear
-  four groups of one instead of one group of four. The TV goldens show the ring.
+  After trying it, the owner found the single column odd on a TV and asked for smaller, tiled
+  buttons: on TV only (owner's choice), **Home and the picker are tiled** and there up/down
+  move by position (`TvGrid`), since everything fits on screen; **Select on a set starts it**
+  (owner's choice). Every move scrolls the focused control on screen: moving by reading order
+  doesn't by itself, and up from the picker's old bottom bar landed below the fold.
+- Consequences: Phones, tablets and the web keep their layout and behaviour (radio group
+  arrows, no ring). The TV picker has no *Start* and no radio buttons: the tile is the choice.
+  The TV goldens show the ring and the tiles; the picker has goldens of its own.
 

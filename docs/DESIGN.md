@@ -106,12 +106,18 @@ On TV, everywhere in the app (T-05, ADR-045):
 
 * **Up/down** move to the next or previous control in reading order, one at a time, and stop at
   the first and last. **Left/right** move to the control beside, if any; on the Rosary screen
-  they move through the steps, except in the app bar (back, read aloud).
-* Every focused control has a **thick ring** in the text colour. Each screen opens with a
+  they move through the steps, except in the app bar (back, read aloud). On the two tiled
+  screens below, which fit the screen, up/down move to the tile above or below instead.
+* **Home** is tiled (TV only, owner's choice): the day in one row (season, saint, suggested
+  mysteries), then tiles in four columns: *Pray the Rosary* (two wide), *Continue*, the Jesse
+  Tree in Advent, the library, Learn, the Chaplet, the journal.
+* **The mystery picker** is a 2×2 grid of the sets (TV only), today's set focused; **Select on a
+  set starts it** (owner's choice), so there is no *Start*. Each tile has an ⓘ beside it for its
+  Learn page; *Guided / Mysteries only* stays at the top.
+* Every focused control has a **thick ring** in the text colour, and the screen scrolls to it. Each screen opens with a
   control focused: Home on *Continue* when a Rosary is in progress, else *Pray the Rosary*.
 * Long texts (About today, a prayer, the Jesse Tree's notes) are split into blocks the D-pad
   stops on, scrolling as it goes.
-* In the mystery picker, each set is its own stop; Select picks it, then down to *Start*.
 * Sliders change only with left/right, so up/down never get stuck on them.
 
 ### 3.4 Responsive layout

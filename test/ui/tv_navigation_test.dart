@@ -48,6 +48,7 @@ void main() {
       final report = await exploreWithDpad(tester);
       expect(report.unreached, isEmpty, reason: '$report');
       expect(report.traps, isEmpty, reason: '$report');
+      expect(report.hidden, isEmpty, reason: '$report');
       expect(
         report.lost.where((l) => !l.startsWith('<screen opened>')),
         isEmpty,
@@ -56,34 +57,44 @@ void main() {
     });
   }
 
-  testWidgets('the mystery picker: up from Start through every set, Select picks one', (
+  testWidgets('the mystery picker: tiles, today\'s focused; Select starts that set', (
     tester,
   ) async {
-    await pumpApp(tester, TestApp(isTelevision: true), size: tv);
+    await pumpApp(tester, TestApp(isTelevision: true), size: tv); // a Monday: Joyful
     await press(tester, LogicalKeyboardKey.select); // Pray the Rosary
-    expect(focused(), 'Start');
+    expect(focused(), startsWith('set-joyful'));
+    expect(find.text('Start'), findsNothing);
 
-    final seen = <String>[];
-    for (var i = 0; i < 12; i++) {
-      await press(tester, LogicalKeyboardKey.arrowUp);
-      seen.add(focused());
-    }
-    for (final set in ['Glorious', 'Sorrowful', 'Luminous', 'Joyful']) {
-      expect(seen.where((s) => s.startsWith('$set Mysteries')), hasLength(1), reason: '$seen');
-    }
-    expect(seen, contains('rosary-mode: Guided'));
-    expect(seen, contains('rosary-mode: Mysteries only'));
-
-    // Back down to the Sorrowful Mysteries, pick them, and on to Start.
-    while (!focused().startsWith('Sorrowful')) {
-      await press(tester, LogicalKeyboardKey.arrowDown);
-    }
+    // A grid: right past Joyful's ⓘ to Luminous, down to Glorious, left to
+    // Sorrowful (past its ⓘ), up to Joyful, Learn more and the mode buttons.
+    await press(tester, LogicalKeyboardKey.arrowRight);
+    expect(focused(), 'learn-joyful');
+    await press(tester, LogicalKeyboardKey.arrowRight);
+    expect(focused(), startsWith('set-luminous'));
+    await press(tester, LogicalKeyboardKey.arrowDown);
+    expect(focused(), startsWith('set-glorious'));
+    await press(tester, LogicalKeyboardKey.arrowLeft, 2);
+    expect(focused(), startsWith('set-sorrowful'));
+    await press(tester, LogicalKeyboardKey.arrowUp);
+    expect(focused(), startsWith('set-joyful'));
+    await press(tester, LogicalKeyboardKey.arrowUp);
+    expect(focused(), 'learn-ways: Learn more');
+    await press(tester, LogicalKeyboardKey.arrowUp);
+    expect(focused(), startsWith('rosary-mode'));
+    await press(tester, LogicalKeyboardKey.arrowDown, 3);
+    expect(focused(), startsWith('set-sorrowful'));
     await press(tester, LogicalKeyboardKey.select);
-    await press(tester, LogicalKeyboardKey.arrowDown, 6);
-    expect(focused(), 'Start', reason: 'Down stops at the last control');
-    await press(tester, LogicalKeyboardKey.select);
-    expect(find.text(MysterySet.sorrowful.name), findsNothing);
     expect(find.text('Sorrowful Mysteries'), findsOneWidget);
+    expect(find.textContaining('Step 1 of 80'), findsOneWidget);
+  });
+
+  testWidgets('each tile\'s ⓘ opens its Learn page', (tester) async {
+    await pumpApp(tester, TestApp(isTelevision: true), size: tv);
+    await press(tester, LogicalKeyboardKey.select);
+    await press(tester, LogicalKeyboardKey.arrowRight);
+    expect(focused(), 'learn-joyful');
+    await press(tester, LogicalKeyboardKey.select);
+    expect(find.text('The Joyful Mysteries'), findsOneWidget);
   });
 
   testWidgets('during the Rosary, up from Next reaches the voice; Select turns it on', (
@@ -121,6 +132,18 @@ void main() {
     expect(focused(), 'Next');
     await press(tester, LogicalKeyboardKey.arrowRight);
     expect(find.textContaining('Step 2 of 80'), findsOneWidget);
+  });
+
+  testWidgets('Home in Advent with a Rosary in progress: every tile reachable', (tester) async {
+    final app = TestApp(isTelevision: true, now: DateTime(2026, 12, 2, 9));
+    await app.savedSession.save(const SavedSession(mysterySet: MysterySet.joyful, index: 3));
+    await pumpApp(tester, app, size: tv);
+    final report = await exploreWithDpad(tester);
+    expect(report.reached.where((s) => s.startsWith('jesse-today')), hasLength(1));
+    expect(report.reached.where((s) => s.startsWith('continue-rosary')), hasLength(1));
+    expect(report.unreached, isEmpty, reason: '$report');
+    expect(report.traps, isEmpty, reason: '$report');
+    expect(report.hidden, isEmpty, reason: '$report');
   });
 
   testWidgets('Home with a Rosary in progress opens on Continue', (tester) async {

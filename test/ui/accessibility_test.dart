@@ -22,9 +22,15 @@ Future<void> tapAndSettle(WidgetTester tester, Finder finder) async {
   await tester.pumpAndSettle();
 }
 
+/// Start, or on TV the suggested set's tile (a Monday: the Joyful Mysteries).
+Finder startButton() {
+  final start = find.text('Start');
+  return start.evaluate().isEmpty ? find.byKey(const Key('set-joyful')) : start;
+}
+
 Future<void> openRosary(WidgetTester tester) async {
   await tapAndSettle(tester, find.text('Pray the Rosary'));
-  await tapAndSettle(tester, find.text('Start'));
+  await tapAndSettle(tester, startButton());
 }
 
 Future<void> press(WidgetTester tester, LogicalKeyboardKey key, int times) async {
@@ -37,7 +43,7 @@ Future<void> press(WidgetTester tester, LogicalKeyboardKey key, int times) async
 Future<void> openMysteriesOnly(WidgetTester tester) async {
   await tapAndSettle(tester, find.text('Pray the Rosary'));
   await tapAndSettle(tester, find.text('Mysteries only'));
-  await tapAndSettle(tester, find.text('Start'));
+  await tapAndSettle(tester, startButton());
 }
 
 /// Scrolls the screen's list to [finder] (lists build only what is on screen), then taps it.

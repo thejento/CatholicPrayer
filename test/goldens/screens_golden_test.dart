@@ -47,6 +47,18 @@ void main() {
         );
       });
 
+      testWidgets('picker · ${theme.name} · $name', (tester) async {
+        final app = TestApp(isTelevision: tv);
+        await app.themeManager.setMode(theme);
+        await pumpApp(tester, app, size: size);
+        await tester.tap(find.text('Pray the Rosary'));
+        await tester.pumpAndSettle();
+        await expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('goldens/picker_${theme.name}_$name.png'),
+        );
+      });
+
       testWidgets('mysteries only · ${theme.name} · $name', (tester) async {
         final app = TestApp(isTelevision: tv);
         await app.themeManager.setMode(theme);
@@ -54,7 +66,8 @@ void main() {
         await pumpApp(tester, app, size: size);
         await tester.tap(find.text('Pray the Rosary'));
         await tester.pumpAndSettle();
-        await tester.tap(find.text('Start'));
+        // On TV the picker's tiles start the Rosary themselves (T-05).
+        await tester.tap(tv ? find.byKey(const Key('set-joyful')) : find.text('Start'));
         await tester.pumpAndSettle();
         // The third mystery: two decades done, the third highlighted.
         for (var i = 0; i < 3; i++) {
