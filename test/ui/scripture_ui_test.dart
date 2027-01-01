@@ -16,7 +16,9 @@ Future<void> openAnnunciation(
   await tester.pumpAndSettle();
   await tester.tap(find.byType(FilledButton).first); // Pray the Rosary
   await tester.pumpAndSettle();
-  await tester.tap(find.byType(FilledButton).last); // Start
+  // Start, or on TV the suggested set's tile.
+  final tile = find.byKey(const Key('set-joyful'));
+  await tester.tap(tile.evaluate().isEmpty ? find.byType(FilledButton).last : tile);
   await tester.pumpAndSettle();
   for (var i = 0; i < 7; i++) {
     await tester.sendKeyEvent(LogicalKeyboardKey.arrowRight);

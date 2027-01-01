@@ -5,7 +5,7 @@
 
 Each issue title starts with a stable ID: **F** = feature, **T** = TV, **W** = web,
 **Q** = quality, **O** = ops/CI/CD, **C** = content, **I** = idea (not committed).
-A new item takes the next free number of its prefix (next: F-36, T-05, W-03, Q-06, O-18, C-05, I-06).
+A new item takes the next free number of its prefix (next: F-36, T-06, W-03, Q-06, O-18, C-05, I-06).
 Iterations are milestones; labels give the type, `owner` for the owner's own tasks,
 `on hold` when blocked. Close the issue from the PR that does it (`Closes #NN`).
 Design: [docs/DESIGN.md](docs/DESIGN.md) · Decisions: [docs/DECISIONS.md](docs/DECISIONS.md)
@@ -96,4 +96,5 @@ Design: [docs/DESIGN.md](docs/DESIGN.md) · Decisions: [docs/DECISIONS.md](docs/
 - [x] Voice-tool dependency: filelock 4.3.0 (GHSA-22wc-j8c9-7gxg and 29 others) in kyutai.txt, alone so the voices don't change (ADR-042); unblocks the OSV check
 - [x] flutter_local_notifications 23 (Dependabot #102): the app compiles against Android 37; minSdk and targetSdk unchanged (ADR-023)
 - [x] Weekly scans fixed: gitleaks pinned to 8.30.1 (8.24.3 ignored the allowlist), MobSF's health check run inside its container (ADR-042)
+- [x] T-05 TV remote: up/down in reading order, focus ring always on screen, no dead ends (mystery picker, Rosary app bar, slider), long texts readable; Home and the picker tiled, Select on a set starts it; every screen walked in tests (ADR-045)
 - [x] Scanner dependency: wcmatch 13.0.1 (GHSA-5fhc-4v76-7q52, published 2026-12-22) via overrides.txt (ADR-042); unblocks the OSV check

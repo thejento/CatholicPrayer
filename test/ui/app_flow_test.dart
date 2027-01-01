@@ -23,7 +23,13 @@ String stepTitle(WidgetTester tester) =>
 Future<void> startRosary(WidgetTester tester) async {
   await tester.tap(find.text('Pray the Rosary'));
   await tester.pumpAndSettle();
-  await tester.tap(find.text('Start'));
+  // On TV the picker has no Start: the focused (suggested) tile starts it.
+  final start = find.text('Start');
+  if (start.evaluate().isEmpty) {
+    await tester.sendKeyEvent(LogicalKeyboardKey.select);
+  } else {
+    await tester.tap(start);
+  }
   await tester.pumpAndSettle();
 }
 

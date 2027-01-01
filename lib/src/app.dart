@@ -20,6 +20,7 @@ import 'reminders/reminder_controller.dart';
 import 'reminders/reminder_sync.dart';
 import 'theme/app_theme.dart';
 import 'routes.dart';
+import 'ui/tv_navigation.dart';
 
 /// Root widget. All dependencies are passed in so tests can supply fakes.
 class CatholicPrayerApp extends StatefulWidget {
@@ -125,7 +126,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp> {
           locale: settings.locale,
           localizationsDelegates: AppLocalizations.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
-          builder: (context, child) => ReminderSync(child: child!),
+          builder: (context, child) =>
+              ReminderSync(child: device.isTelevision ? TvNavigation(child: child!) : child!),
         ),
       ),
     );

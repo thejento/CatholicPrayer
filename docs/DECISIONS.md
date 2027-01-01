@@ -616,3 +616,33 @@ Template:
   is still being revised: its hash pin stops the build when it changes, and the new text must
   be reviewed. The figures' texts and the Spanish and French choices belong in the
   native-speaker review (C-02).
+
+## ADR-045: On TV, up/down follow reading order, focus is always visible, Home and the picker are tiled
+- Date: 2026-12-31 · Status: Accepted
+- Context: The owner tried the app on a Google TV Streamer (T-05) and got stuck. In the mystery
+  picker the radio group kept up/down to cycle through the four sets, so Start was out of reach.
+  During the Rosary, up from Next landed on the screen's own key handler, which covers the whole
+  screen, so the read-aloud button was out of reach. The settings slider kept up/down. Focus was
+  barely visible, and some long texts (About today, the Litany) could not be scrolled.
+- Options considered: fix each screen with geometric (directional) focus moves; move by
+  reading order; scroll the page when the next control is far away.
+- Decision: On TV (`TvNavigation`, `ui/tv_navigation.dart`) **up/down move to the next or
+  previous control in reading order** and stop at the ends; left/right stay geometric for
+  controls side by side (the Rosary keeps them for Back/Next outside its app bar). Geometry
+  alone was unreliable with an app bar, a fixed bottom bar and lists longer than the screen:
+  down from the back arrow jumped straight to Start. The app runs in **directional navigation
+  mode**, so sliders only take left/right. Each kind of control gets a **4 px focus ring** in the
+  text colour and a stronger tint. Long texts use **`TvReadable`** blocks, the pattern the Learn
+  and Bible screens already had; scrolling the page by itself was tried and dropped, as it could
+  leave focus on a control scrolled off screen. Screens are checked by a test that walks them
+  with the four arrows (`test/helpers/dpad.dart`): every control reachable, and from every
+  control back to all the others.
+  After trying it, the owner found the single column odd on a TV and asked for smaller, tiled
+  buttons: on TV only (owner's choice), **Home and the picker are tiled** and there up/down
+  move by position (`TvGrid`), since everything fits on screen; **Select on a set starts it**
+  (owner's choice). Every move scrolls the focused control on screen: moving by reading order
+  doesn't by itself, and up from the picker's old bottom bar landed below the fold.
+- Consequences: Phones, tablets and the web keep their layout and behaviour (radio group
+  arrows, no ring). The TV picker has no *Start* and no radio buttons: the tile is the choice.
+  The TV goldens show the ring and the tiles; the picker has goldens of its own.
+
